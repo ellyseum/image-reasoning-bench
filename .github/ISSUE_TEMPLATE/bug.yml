@@ -1,0 +1,26 @@
+name: Bug in the scorer, generator or data
+description: Something is measured, drawn or recorded wrongly.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+      description: The run id(s), the file, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce
+      description: The exact command and its output.
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Commit or release
+      placeholder: e.g. v0.1.0 or a commit SHA
+    validations:
+      required: true

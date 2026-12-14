@@ -1,0 +1,34 @@
+name: Results for another model
+description: Propose adding a model's results to the table.
+labels: ["results"]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Model or endpoint id
+      description: The exact id the outputs were produced with.
+    validations:
+      required: true
+  - type: textarea
+    id: settings
+    attributes:
+      label: Settings
+      description: Output size, any non-default options, and how many images per request.
+    validations:
+      required: true
+  - type: textarea
+    id: labels
+    attributes:
+      label: Who or what produced the labels
+      description: A person, or which model with which instruction. Include the hidden-control results.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: Scores come from `irbench score` on unedited outputs, one output per input
+          required: true
+        - label: Output images are not attached to the pull request
+          required: true
