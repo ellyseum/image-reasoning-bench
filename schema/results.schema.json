@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "results.schema.json",
+  "title": "Combined results: code scores plus labels",
+  "type": "object",
+  "required": ["label_batches", "models"],
+  "additionalProperties": false,
+  "properties": {
+    "label_batches": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["file", "models", "hidden_controls", "hidden_controls_all_correct"],
+        "additionalProperties": false,
+        "properties": {
+          "file": {"type": "string", "pattern": "^results/labels/[^/]+\\.csv$"},
+          "models": {"type": "array", "items": {"type": "string"}},
+          "hidden_controls": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["run_id", "expected", "label", "match"],
+              "additionalProperties": false,
+              "properties": {
+                "run_id": {"type": "string"},
+                "expected": {"type": "string"},
+                "label": {"type": "string"},
+                "match": {"type": "boolean"}
+              }
+            }
+          },
+          "hidden_controls_all_correct": {"type": "boolean"}
+        }
+      }
+    },
+    "models": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["summary", "runs"],
+        "additionalProperties": false,
+        "properties": {
+          "summary": {"$ref": "#/$defs/summary"},
+          "runs": {"type": "array", "items": {"$ref": "#/$defs/row"}}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "count": {"type": "integer", "minimum": 0},
+    "summary": {
+      "type": "object",
+      "required": [
+        "endpoint", "ran", "of", "correct", "strict_correct", "right_box", "content_pass", "content_by_label",
+        "content_unlabelled", "per_category_of_9", "per_test", "tests_3_of_3", "tests_some", "tests_0_of_3",
+        "boxes_changed", "no_box_changed", "more_than_one_box_changed", "scene_preserved", "nothing_extra"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "endpoint": {"type": "string"},
+        "ran": {"$ref": "#/$defs/count"},
+        "of": {"$ref": "#/$defs/count"},
+        "correct": {"$ref": "#/$defs/count"},
+        "strict_correct": {"$ref": "#/$defs/count"},
+        "right_box": {"$ref": "#/$defs/count"},
+        "content_pass": {"$ref": "#/$defs/count"},
+        "content_by_label": {"$ref": "#/$defs/count"},
+        "content_unlabelled": {"$ref": "#/$defs/count"},
+        "per_category_of_9": {"type": "object", "additionalProperties": {"$ref": "#/$defs/count"}},
+        "per_test": {"type": "object", "additionalProperties": {"$ref": "#/$defs/count"}},
+        "tests_3_of_3": {"$ref": "#/$defs/count"},
+        "tests_some": {"$ref": "#/$defs/count"},
+        "tests_0_of_3": {"$ref": "#/$defs/count"},
+        "boxes_changed": {
+          "type": "object",
+          "additionalProperties": {"type": "object", "additionalProperties": {"$ref": "#/$defs/count"}}
+        },
+        "no_box_changed": {"$ref": "#/$defs/count"},
+        "more_than_one_box_changed": {"$ref": "#/$defs/count"},
+        "scene_preserved": {"$ref": "#/$defs/count"},
+        "nothing_extra": {"$ref": "#/$defs/count"}
+      }
+    },
+    "row": {
+      "type": "object",
+      "required": ["run_id", "test", "category", "expected", "correct_box", "ran", "correct", "strict"],
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {"type": "string"},
+        "test": {"type": "string"},
+        "category": {"type": "string"},
+        "expected": {"type": ["string", "integer"]},
+        "correct_box": {"type": "string", "pattern": "^(left|middle|right)/(small|medium|large)/(red|green|blue)$"},
+        "ran": {"type": "boolean"},
+        "right_box": {"type": "boolean"},
+        "box_shares": {"type": "array", "items": {"type": "number"}},
+        "changed_boxes": {"type": "array", "items": {"type": "string"}},
+        "content": {"$ref": "content.schema.json"},
+        "scene_preserved": {"type": "boolean"},
+        "scene_top_mad": {"type": "number"},
+        "scene_border_mad": {"type": "number"},
+        "nothing_extra": {"type": "boolean"},
+        "extra_components": {"type": "array", "items": {"type": "integer"}},
+        "correct": {"type": "boolean"},
+        "strict": {"type": "boolean"}
+      }
+    }
+  }
+}

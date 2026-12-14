@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "layouts.schema.json",
+  "title": "Reference box layouts",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": ["file", "boxes", "smallest", "largest"],
+    "additionalProperties": false,
+    "properties": {
+      "file": {"type": "string", "pattern": "^data/layouts/layout-[0-9]+\\.png$"},
+      "smallest": {"enum": ["red", "green", "blue"]},
+      "largest": {"enum": ["red", "green", "blue"]},
+      "boxes": {
+        "type": "array",
+        "minItems": 3,
+        "maxItems": 3,
+        "items": {
+          "type": "object",
+          "required": ["position", "size", "colour", "rect"],
+          "additionalProperties": false,
+          "properties": {
+            "position": {"enum": ["left", "middle", "right"]},
+            "size": {"enum": ["small", "medium", "large"]},
+            "colour": {"enum": ["red", "green", "blue"]},
+            "rect": {
+              "type": "array",
+              "items": {"type": "integer", "minimum": 0, "maximum": 1023},
+              "minItems": 4,
+              "maxItems": 4
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "content.schema.json",
+  "title": "Content check of one run",
+  "type": "object",
+  "required": ["method", "verdict"],
+  "additionalProperties": false,
+  "properties": {
+    "method": {"enum": ["colour", "count_dots", "shape", "text", "object"]},
+    "verdict": {"enum": ["pass", "fail", "needs_label", "unlabelled"]},
+    "reason": {"type": "string"},
+    "share_expected": {"type": "number", "minimum": 0, "maximum": 1},
+    "dominant": {"type": ["string", "null"]},
+    "dominant_share": {"type": "number", "minimum": 0, "maximum": 1},
+    "count": {"type": "integer", "minimum": 0},
+    "sizes": {"type": "array", "items": {"type": "integer", "minimum": 0}},
+    "metrics": {
+      "type": ["object", "null"],
+      "required": ["area", "solidity", "circularity", "elongation", "touches_crop_edge"],
+      "additionalProperties": false,
+      "properties": {
+        "area": {"type": "number"},
+        "solidity": {"type": "number"},
+        "circularity": {"type": "number"},
+        "elongation": {"type": "number"},
+        "touches_crop_edge": {"type": "boolean"}
+      }
+    },
+    "code_class": {"enum": ["star", "circle", "square", "triangle", null]},
+    "label": {"type": "string"},
+    "by": {"type": "string", "pattern": "^(code|none|label.*)$"}
+  }
+}

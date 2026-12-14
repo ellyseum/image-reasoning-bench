@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "models.schema.json",
+  "title": "Model registry: short name to endpoint id",
+  "type": "object",
+  "propertyNames": {"pattern": "^[a-z0-9][a-z0-9.-]*$"},
+  "additionalProperties": {
+    "type": "object",
+    "required": ["endpoint"],
+    "additionalProperties": false,
+    "properties": {"endpoint": {"type": "string", "minLength": 1}}
+  }
+}

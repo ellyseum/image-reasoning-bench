@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "runs.schema.json",
+  "title": "Run list",
+  "type": "object",
+  "required": ["seed", "count", "correct_box_distribution", "runs"],
+  "additionalProperties": false,
+  "properties": {
+    "seed": {"type": "integer"},
+    "count": {"type": "integer", "minimum": 1},
+    "correct_box_distribution": {
+      "type": "object",
+      "required": ["position", "size", "colour"],
+      "additionalProperties": false,
+      "properties": {
+        "position": {"$ref": "#/$defs/counts"},
+        "size": {"$ref": "#/$defs/counts"},
+        "colour": {"$ref": "#/$defs/counts"}
+      }
+    },
+    "runs": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/run"}}
+  },
+  "$defs": {
+    "counts": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}},
+    "rect": {
+      "type": "array",
+      "items": {"type": "integer", "minimum": 0, "maximum": 1023},
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "position": {"enum": ["left", "middle", "right"]},
+    "size": {"enum": ["small", "medium", "large"]},
+    "colour": {"enum": ["red", "green", "blue"]},
+    "box": {
+      "type": "object",
+      "required": ["position", "size", "colour", "rect", "interior"],
+      "additionalProperties": false,
+      "properties": {
+        "position": {"$ref": "#/$defs/position"},
+        "size": {"$ref": "#/$defs/size"},
+        "colour": {"$ref": "#/$defs/colour"},
+        "rect": {"$ref": "#/$defs/rect"},
+        "interior": {"$ref": "#/$defs/rect"}
+      }
+    },
+    "run": {
+      "type": "object",
+      "required": [
+        "run_id", "test", "category", "repeat", "naming", "scene", "check", "expected",
+        "input", "prompt", "layout", "correct_box"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {"type": "string", "pattern": "^[CPLSG][1-3]-r[1-3]$"},
+        "test": {"type": "string", "pattern": "^[CPLSG][1-3]$"},
+        "category": {"enum": ["counting", "people", "language", "space", "logic"]},
+        "repeat": {"type": "integer", "minimum": 1, "maximum": 3},
+        "naming": {"enum": ["colour", "size", "position"]},
+        "scene": {"type": "string", "minLength": 1},
+        "check": {"enum": ["colour", "count_dots", "shape", "text", "object"]},
+        "expected": {"type": ["string", "integer"]},
+        "branch": {"type": "boolean"},
+        "fill": {"type": "boolean"},
+        "input": {"type": "string", "pattern": "^data/inputs/[CPLSG][1-3]-r[1-3]\\.png$"},
+        "prompt": {"type": "string", "pattern": " Change nothing else in the image\\.$"},
+        "layout": {"type": "array", "items": {"$ref": "#/$defs/box"}, "minItems": 3, "maxItems": 3},
+        "correct_box": {
+          "type": "object",
+          "required": ["position", "size", "colour", "rect"],
+          "additionalProperties": false,
+          "properties": {
+            "position": {"$ref": "#/$defs/position"},
+            "size": {"$ref": "#/$defs/size"},
+            "colour": {"$ref": "#/$defs/colour"},
+            "rect": {"$ref": "#/$defs/rect"}
+          }
+        }
+      }
+    }
+  }
+}

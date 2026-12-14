@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "scores.schema.json",
+  "title": "Code scores for one model",
+  "type": "object",
+  "required": ["model", "SCENE_TOL", "results"],
+  "additionalProperties": false,
+  "properties": {
+    "model": {"type": "string", "pattern": "^[a-z0-9][a-z0-9.-]*$"},
+    "SCENE_TOL": {
+      "type": "object",
+      "required": ["top", "border"],
+      "additionalProperties": false,
+      "properties": {"top": {"type": "number"}, "border": {"type": "number"}}
+    },
+    "results": {
+      "type": "array",
+      "items": {"oneOf": [{"$ref": "#/$defs/missing"}, {"$ref": "#/$defs/scored"}]}
+    }
+  },
+  "$defs": {
+    "missing": {
+      "type": "object",
+      "required": ["run_id", "missing"],
+      "additionalProperties": false,
+      "properties": {"run_id": {"type": "string"}, "missing": {"const": true}}
+    },
+    "scored": {
+      "type": "object",
+      "required": [
+        "run_id", "output", "output_size", "box_shares", "changed_boxes", "right_box", "content",
+        "scene_top_mad", "scene_border_mad", "scene_preserved", "extra_components", "nothing_extra"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {"type": "string", "pattern": "^[CPLSG][1-3]-r[1-3]$"},
+        "output": {"type": "string", "pattern": "^outputs/[a-z0-9_][a-z0-9.-]*/[CPLSG][1-3]-r[1-3](-[a-z-]+)?\\.png$"},
+        "output_size": {"type": "array", "items": {"type": "integer", "minimum": 1}, "minItems": 2, "maxItems": 2},
+        "box_shares": {"type": "array", "items": {"type": "number", "minimum": 0, "maximum": 1}, "minItems": 3, "maxItems": 3},
+        "changed_boxes": {"type": "array", "items": {"enum": ["left", "middle", "right"]}, "maxItems": 3},
+        "right_box": {"type": "boolean"},
+        "content": {"$ref": "content.schema.json"},
+        "scene_top_mad": {"type": "number", "minimum": 0},
+        "scene_border_mad": {"type": "number", "minimum": 0},
+        "scene_preserved": {"type": "boolean"},
+        "extra_components": {"type": "array", "items": {"type": "integer", "minimum": 0}},
+        "nothing_extra": {"type": "boolean"}
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "controls.schema.json",
+  "title": "Scorer control readings",
+  "type": "object",
+  "required": [
+    "PIX_T", "MARGIN", "BOX_SHARE", "EXTRA_AREA", "OPEN_R", "noise_control", "SCENE_TOL", "SCENE_TOL_rule",
+    "untouched_input", "drawn_answer", "noisy_answer", "negative_controls", "drawn_answer_details"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "PIX_T": {"type": "integer"},
+    "MARGIN": {"type": "integer"},
+    "BOX_SHARE": {"type": "number"},
+    "EXTRA_AREA": {"type": "integer"},
+    "OPEN_R": {"type": "integer"},
+    "noise_control": {
+      "type": "object",
+      "required": ["what", "top_mad_max", "top_mad_mean", "border_mad_max", "border_mad_mean"],
+      "additionalProperties": false,
+      "properties": {
+        "what": {"type": "string"},
+        "top_mad_max": {"type": "number"},
+        "top_mad_mean": {"type": "number"},
+        "border_mad_max": {"type": "number"},
+        "border_mad_mean": {"type": "number"}
+      }
+    },
+    "SCENE_TOL": {
+      "type": "object",
+      "required": ["top", "border"],
+      "additionalProperties": false,
+      "properties": {"top": {"type": "number"}, "border": {"type": "number"}}
+    },
+    "SCENE_TOL_rule": {"type": "string"},
+    "untouched_input": {
+      "type": "object",
+      "required": ["right_box_failed", "of", "verdict"],
+      "properties": {"verdict": {"const": "PASS (all fail right_box)"}}
+    },
+    "drawn_answer": {
+      "type": "object",
+      "required": ["all_checks_pass", "of", "content_by_code_pass", "content_needs_label", "failures", "verdict"],
+      "properties": {"verdict": {"const": "PASS"}, "failures": {"maxItems": 0}}
+    },
+    "noisy_answer": {"type": "object", "required": ["all_checks_pass", "of", "failures"]},
+    "negative_controls": {
+      "type": "object",
+      "required": [
+        "wrong_content_failed", "wrong_content_of", "wrong_box_failed", "wrong_box_of",
+        "stray_mark_failed", "stray_mark_of", "not_failed"
+      ],
+      "properties": {"not_failed": {"maxItems": 0}}
+    },
+    "drawn_answer_details": {"type": "array", "items": {"$ref": "scores.schema.json#/$defs/scored"}}
+  }
+}
