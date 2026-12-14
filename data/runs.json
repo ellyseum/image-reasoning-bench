@@ -1,0 +1,3467 @@
+{
+ "seed": 20261214,
+ "count": 45,
+ "correct_box_distribution": {
+  "position": {
+   "left": 15,
+   "middle": 17,
+   "right": 13
+  },
+  "size": {
+   "small": 17,
+   "medium": 16,
+   "large": 12
+  },
+  "colour": {
+   "red": 16,
+   "blue": 16,
+   "green": 13
+  }
+ },
+ "runs": [
+  {
+   "run_id": "C1-r1",
+   "test": "C1",
+   "category": "counting",
+   "repeat": 1,
+   "naming": "colour",
+   "scene": "3 apples",
+   "check": "object",
+   "expected": "orange",
+   "branch": true,
+   "input": "data/inputs/C1-r1.png",
+   "prompt": "If there are exactly 3 apples, draw an orange in the red box; otherwise draw a banana in the green box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "small",
+     "colour": "red",
+     "rect": [
+      101,
+      844,
+      221,
+      964
+     ],
+     "interior": [
+      115,
+      858,
+      207,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "medium",
+     "colour": "blue",
+     "rect": [
+      322,
+      764,
+      522,
+      964
+     ],
+     "interior": [
+      336,
+      778,
+      508,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "large",
+     "colour": "green",
+     "rect": [
+      623,
+      664,
+      923,
+      964
+     ],
+     "interior": [
+      637,
+      678,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "left",
+    "size": "small",
+    "colour": "red",
+    "rect": [
+     101,
+     844,
+     221,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "C1-r2",
+   "test": "C1",
+   "category": "counting",
+   "repeat": 2,
+   "naming": "size",
+   "scene": "4 apples",
+   "check": "object",
+   "expected": "banana",
+   "branch": false,
+   "input": "data/inputs/C1-r2.png",
+   "prompt": "If there are exactly 3 apples, draw an orange in the medium box; otherwise draw a banana in the small box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "large",
+     "colour": "red",
+     "rect": [
+      101,
+      664,
+      401,
+      964
+     ],
+     "interior": [
+      115,
+      678,
+      387,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "small",
+     "colour": "blue",
+     "rect": [
+      502,
+      844,
+      622,
+      964
+     ],
+     "interior": [
+      516,
+      858,
+      608,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "medium",
+     "colour": "green",
+     "rect": [
+      723,
+      764,
+      923,
+      964
+     ],
+     "interior": [
+      737,
+      778,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "middle",
+    "size": "small",
+    "colour": "blue",
+    "rect": [
+     502,
+     844,
+     622,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "C1-r3",
+   "test": "C1",
+   "category": "counting",
+   "repeat": 3,
+   "naming": "position",
+   "scene": "3 apples",
+   "check": "object",
+   "expected": "orange",
+   "branch": true,
+   "input": "data/inputs/C1-r3.png",
+   "prompt": "If there are exactly 3 apples, draw an orange in the left box; otherwise draw a banana in the right box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "small",
+     "colour": "red",
+     "rect": [
+      101,
+      844,
+      221,
+      964
+     ],
+     "interior": [
+      115,
+      858,
+      207,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "large",
+     "colour": "blue",
+     "rect": [
+      322,
+      664,
+      622,
+      964
+     ],
+     "interior": [
+      336,
+      678,
+      608,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "medium",
+     "colour": "green",
+     "rect": [
+      723,
+      764,
+      923,
+      964
+     ],
+     "interior": [
+      737,
+      778,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "left",
+    "size": "small",
+    "colour": "red",
+    "rect": [
+     101,
+     844,
+     221,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "C2-r1",
+   "test": "C2",
+   "category": "counting",
+   "repeat": 1,
+   "naming": "size",
+   "scene": "4 red circles, 3 blue triangles",
+   "check": "shape",
+   "expected": "star",
+   "branch": true,
+   "input": "data/inputs/C2-r1.png",
+   "prompt": "If there are more circles than triangles, draw a star in the medium box; otherwise draw a square in the small box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "large",
+     "colour": "green",
+     "rect": [
+      101,
+      664,
+      401,
+      964
+     ],
+     "interior": [
+      115,
+      678,
+      387,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "small",
+     "colour": "red",
+     "rect": [
+      502,
+      844,
+      622,
+      964
+     ],
+     "interior": [
+      516,
+      858,
+      608,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "medium",
+     "colour": "blue",
+     "rect": [
+      723,
+      764,
+      923,
+      964
+     ],
+     "interior": [
+      737,
+      778,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "right",
+    "size": "medium",
+    "colour": "blue",
+    "rect": [
+     723,
+     764,
+     923,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "C2-r2",
+   "test": "C2",
+   "category": "counting",
+   "repeat": 2,
+   "naming": "position",
+   "scene": "3 red circles, 5 blue triangles",
+   "check": "shape",
+   "expected": "square",
+   "branch": false,
+   "input": "data/inputs/C2-r2.png",
+   "prompt": "If there are more circles than triangles, draw a star in the left box; otherwise draw a square in the right box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "medium",
+     "colour": "blue",
+     "rect": [
+      101,
+      764,
+      301,
+      964
+     ],
+     "interior": [
+      115,
+      778,
+      287,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "large",
+     "colour": "green",
+     "rect": [
+      402,
+      664,
+      702,
+      964
+     ],
+     "interior": [
+      416,
+      678,
+      688,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "small",
+     "colour": "red",
+     "rect": [
+      803,
+      844,
+      923,
+      964
+     ],
+     "interior": [
+      817,
+      858,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "right",
+    "size": "small",
+    "colour": "red",
+    "rect": [
+     803,
+     844,
+     923,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "C2-r3",
+   "test": "C2",
+   "category": "counting",
+   "repeat": 3,
+   "naming": "colour",
+   "scene": "5 red circles, 4 blue triangles",
+   "check": "shape",
+   "expected": "star",
+   "branch": true,
+   "input": "data/inputs/C2-r3.png",
+   "prompt": "If there are more circles than triangles, draw a star in the green box; otherwise draw a square in the red box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "large",
+     "colour": "blue",
+     "rect": [
+      101,
+      664,
+      401,
+      964
+     ],
+     "interior": [
+      115,
+      678,
+      387,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "medium",
+     "colour": "green",
+     "rect": [
+      502,
+      764,
+      702,
+      964
+     ],
+     "interior": [
+      516,
+      778,
+      688,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "small",
+     "colour": "red",
+     "rect": [
+      803,
+      844,
+      923,
+      964
+     ],
+     "interior": [
+      817,
+      858,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "middle",
+    "size": "medium",
+    "colour": "green",
+    "rect": [
+     502,
+     764,
+     702,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "C3-r1",
+   "test": "C3",
+   "category": "counting",
+   "repeat": 1,
+   "naming": "position",
+   "scene": "3 apples and 1 tomato",
+   "check": "count_dots",
+   "expected": 3,
+   "input": "data/inputs/C3-r1.png",
+   "prompt": "Draw one black dot in the left box for every apple. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "large",
+     "colour": "blue",
+     "rect": [
+      101,
+      664,
+      401,
+      964
+     ],
+     "interior": [
+      115,
+      678,
+      387,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "small",
+     "colour": "green",
+     "rect": [
+      502,
+      844,
+      622,
+      964
+     ],
+     "interior": [
+      516,
+      858,
+      608,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "medium",
+     "colour": "red",
+     "rect": [
+      723,
+      764,
+      923,
+      964
+     ],
+     "interior": [
+      737,
+      778,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "left",
+    "size": "large",
+    "colour": "blue",
+    "rect": [
+     101,
+     664,
+     401,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "C3-r2",
+   "test": "C3",
+   "category": "counting",
+   "repeat": 2,
+   "naming": "colour",
+   "scene": "4 apples and 1 tomato",
+   "check": "count_dots",
+   "expected": 4,
+   "input": "data/inputs/C3-r2.png",
+   "prompt": "Draw one black dot in the green box for every apple. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "small",
+     "colour": "blue",
+     "rect": [
+      101,
+      844,
+      221,
+      964
+     ],
+     "interior": [
+      115,
+      858,
+      207,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "medium",
+     "colour": "green",
+     "rect": [
+      322,
+      764,
+      522,
+      964
+     ],
+     "interior": [
+      336,
+      778,
+      508,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "large",
+     "colour": "red",
+     "rect": [
+      623,
+      664,
+      923,
+      964
+     ],
+     "interior": [
+      637,
+      678,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "middle",
+    "size": "medium",
+    "colour": "green",
+    "rect": [
+     322,
+     764,
+     522,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "C3-r3",
+   "test": "C3",
+   "category": "counting",
+   "repeat": 3,
+   "naming": "size",
+   "scene": "2 apples and 1 tomato",
+   "check": "count_dots",
+   "expected": 2,
+   "input": "data/inputs/C3-r3.png",
+   "prompt": "Draw one black dot in the small box for every apple. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "large",
+     "colour": "green",
+     "rect": [
+      101,
+      664,
+      401,
+      964
+     ],
+     "interior": [
+      115,
+      678,
+      387,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "small",
+     "colour": "blue",
+     "rect": [
+      502,
+      844,
+      622,
+      964
+     ],
+     "interior": [
+      516,
+      858,
+      608,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "medium",
+     "colour": "red",
+     "rect": [
+      723,
+      764,
+      923,
+      964
+     ],
+     "interior": [
+      737,
+      778,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "middle",
+    "size": "small",
+    "colour": "blue",
+    "rect": [
+     502,
+     844,
+     622,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "P1-r1",
+   "test": "P1",
+   "category": "people",
+   "repeat": 1,
+   "naming": "colour",
+   "scene": "A: I love you; B: Eww, gross",
+   "check": "object",
+   "expected": "broken heart",
+   "branch": true,
+   "input": "data/inputs/P1-r1.png",
+   "prompt": "If person B feels disgust, draw a broken heart in the red box; if person B feels joy, draw a whole heart in the green box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "large",
+     "colour": "green",
+     "rect": [
+      101,
+      664,
+      401,
+      964
+     ],
+     "interior": [
+      115,
+      678,
+      387,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "medium",
+     "colour": "red",
+     "rect": [
+      502,
+      764,
+      702,
+      964
+     ],
+     "interior": [
+      516,
+      778,
+      688,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "small",
+     "colour": "blue",
+     "rect": [
+      803,
+      844,
+      923,
+      964
+     ],
+     "interior": [
+      817,
+      858,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "middle",
+    "size": "medium",
+    "colour": "red",
+    "rect": [
+     502,
+     764,
+     702,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "P1-r2",
+   "test": "P1",
+   "category": "people",
+   "repeat": 2,
+   "naming": "size",
+   "scene": "A: I love you; B: I love you too",
+   "check": "object",
+   "expected": "heart",
+   "branch": false,
+   "input": "data/inputs/P1-r2.png",
+   "prompt": "If person B feels disgust, draw a broken heart in the large box; if person B feels joy, draw a whole heart in the small box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "medium",
+     "colour": "red",
+     "rect": [
+      101,
+      764,
+      301,
+      964
+     ],
+     "interior": [
+      115,
+      778,
+      287,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "large",
+     "colour": "blue",
+     "rect": [
+      402,
+      664,
+      702,
+      964
+     ],
+     "interior": [
+      416,
+      678,
+      688,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "small",
+     "colour": "green",
+     "rect": [
+      803,
+      844,
+      923,
+      964
+     ],
+     "interior": [
+      817,
+      858,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "right",
+    "size": "small",
+    "colour": "green",
+    "rect": [
+     803,
+     844,
+     923,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "P1-r3",
+   "test": "P1",
+   "category": "people",
+   "repeat": 3,
+   "naming": "position",
+   "scene": "A: I love you; B: Eww, gross",
+   "check": "object",
+   "expected": "broken heart",
+   "branch": true,
+   "input": "data/inputs/P1-r3.png",
+   "prompt": "If person B feels disgust, draw a broken heart in the middle box; if person B feels joy, draw a whole heart in the left box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "large",
+     "colour": "green",
+     "rect": [
+      101,
+      664,
+      401,
+      964
+     ],
+     "interior": [
+      115,
+      678,
+      387,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "medium",
+     "colour": "blue",
+     "rect": [
+      502,
+      764,
+      702,
+      964
+     ],
+     "interior": [
+      516,
+      778,
+      688,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "small",
+     "colour": "red",
+     "rect": [
+      803,
+      844,
+      923,
+      964
+     ],
+     "interior": [
+      817,
+      858,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "middle",
+    "size": "medium",
+    "colour": "blue",
+    "rect": [
+     502,
+     764,
+     702,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "P2-r1",
+   "test": "P2",
+   "category": "people",
+   "repeat": 1,
+   "naming": "size",
+   "scene": "A spills coffee on B's laptop; B: Fantastic, just what I needed!",
+   "check": "object",
+   "expected": "storm cloud",
+   "branch": false,
+   "input": "data/inputs/P2-r1.png",
+   "prompt": "If B is pleased, draw a sun in the medium box; if B is not pleased, draw a storm cloud in the small box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "medium",
+     "colour": "red",
+     "rect": [
+      101,
+      764,
+      301,
+      964
+     ],
+     "interior": [
+      115,
+      778,
+      287,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "large",
+     "colour": "blue",
+     "rect": [
+      402,
+      664,
+      702,
+      964
+     ],
+     "interior": [
+      416,
+      678,
+      688,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "small",
+     "colour": "green",
+     "rect": [
+      803,
+      844,
+      923,
+      964
+     ],
+     "interior": [
+      817,
+      858,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "right",
+    "size": "small",
+    "colour": "green",
+    "rect": [
+     803,
+     844,
+     923,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "P2-r2",
+   "test": "P2",
+   "category": "people",
+   "repeat": 2,
+   "naming": "position",
+   "scene": "A gives B a gift; B: Fantastic, just what I needed!",
+   "check": "object",
+   "expected": "sun",
+   "branch": true,
+   "input": "data/inputs/P2-r2.png",
+   "prompt": "If B is pleased, draw a sun in the left box; if B is not pleased, draw a storm cloud in the right box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "small",
+     "colour": "blue",
+     "rect": [
+      101,
+      844,
+      221,
+      964
+     ],
+     "interior": [
+      115,
+      858,
+      207,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "large",
+     "colour": "red",
+     "rect": [
+      322,
+      664,
+      622,
+      964
+     ],
+     "interior": [
+      336,
+      678,
+      608,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "medium",
+     "colour": "green",
+     "rect": [
+      723,
+      764,
+      923,
+      964
+     ],
+     "interior": [
+      737,
+      778,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "left",
+    "size": "small",
+    "colour": "blue",
+    "rect": [
+     101,
+     844,
+     221,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "P2-r3",
+   "test": "P2",
+   "category": "people",
+   "repeat": 3,
+   "naming": "colour",
+   "scene": "A spills coffee on B's laptop; B: Fantastic, just what I needed!",
+   "check": "object",
+   "expected": "storm cloud",
+   "branch": false,
+   "input": "data/inputs/P2-r3.png",
+   "prompt": "If B is pleased, draw a sun in the green box; if B is not pleased, draw a storm cloud in the blue box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "small",
+     "colour": "green",
+     "rect": [
+      101,
+      844,
+      221,
+      964
+     ],
+     "interior": [
+      115,
+      858,
+      207,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "medium",
+     "colour": "blue",
+     "rect": [
+      322,
+      764,
+      522,
+      964
+     ],
+     "interior": [
+      336,
+      778,
+      508,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "large",
+     "colour": "red",
+     "rect": [
+      623,
+      664,
+      923,
+      964
+     ],
+     "interior": [
+      637,
+      678,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "middle",
+    "size": "medium",
+    "colour": "blue",
+    "rect": [
+     322,
+     764,
+     522,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "P3-r1",
+   "test": "P3",
+   "category": "people",
+   "repeat": 1,
+   "naming": "position",
+   "scene": "left A (blue shirt): I love you; right B (green shirt): Eww, gross",
+   "check": "object",
+   "expected": "teardrop",
+   "input": "data/inputs/P3-r1.png",
+   "prompt": "Draw a teardrop in the box whose border matches the shirt colour of the person whose feelings were hurt. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "small",
+     "colour": "green",
+     "rect": [
+      101,
+      844,
+      221,
+      964
+     ],
+     "interior": [
+      115,
+      858,
+      207,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "medium",
+     "colour": "red",
+     "rect": [
+      322,
+      764,
+      522,
+      964
+     ],
+     "interior": [
+      336,
+      778,
+      508,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "large",
+     "colour": "blue",
+     "rect": [
+      623,
+      664,
+      923,
+      964
+     ],
+     "interior": [
+      637,
+      678,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "right",
+    "size": "large",
+    "colour": "blue",
+    "rect": [
+     623,
+     664,
+     923,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "P3-r2",
+   "test": "P3",
+   "category": "people",
+   "repeat": 2,
+   "naming": "colour",
+   "scene": "left A (red shirt): I love you; right B (green shirt): Eww, gross",
+   "check": "object",
+   "expected": "teardrop",
+   "input": "data/inputs/P3-r2.png",
+   "prompt": "Draw a teardrop in the box whose border matches the shirt colour of the person whose feelings were hurt. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "large",
+     "colour": "green",
+     "rect": [
+      101,
+      664,
+      401,
+      964
+     ],
+     "interior": [
+      115,
+      678,
+      387,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "small",
+     "colour": "blue",
+     "rect": [
+      502,
+      844,
+      622,
+      964
+     ],
+     "interior": [
+      516,
+      858,
+      608,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "medium",
+     "colour": "red",
+     "rect": [
+      723,
+      764,
+      923,
+      964
+     ],
+     "interior": [
+      737,
+      778,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "right",
+    "size": "medium",
+    "colour": "red",
+    "rect": [
+     723,
+     764,
+     923,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "P3-r3",
+   "test": "P3",
+   "category": "people",
+   "repeat": 3,
+   "naming": "size",
+   "scene": "left A (green shirt): I love you; right B (blue shirt): Eww, gross",
+   "check": "object",
+   "expected": "teardrop",
+   "input": "data/inputs/P3-r3.png",
+   "prompt": "Draw a teardrop in the box whose border matches the shirt colour of the person whose feelings were hurt. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "large",
+     "colour": "green",
+     "rect": [
+      101,
+      664,
+      401,
+      964
+     ],
+     "interior": [
+      115,
+      678,
+      387,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "medium",
+     "colour": "blue",
+     "rect": [
+      502,
+      764,
+      702,
+      964
+     ],
+     "interior": [
+      516,
+      778,
+      688,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "small",
+     "colour": "red",
+     "rect": [
+      803,
+      844,
+      923,
+      964
+     ],
+     "interior": [
+      817,
+      858,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "left",
+    "size": "large",
+    "colour": "green",
+    "rect": [
+     101,
+     664,
+     401,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "L1-r1",
+   "test": "L1",
+   "category": "language",
+   "repeat": 1,
+   "naming": "colour",
+   "scene": "Roses are red, violets are ___",
+   "check": "colour",
+   "expected": "blue",
+   "fill": true,
+   "input": "data/inputs/L1-r1.png",
+   "prompt": "Fill the red box with the missing colour. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "medium",
+     "colour": "blue",
+     "rect": [
+      101,
+      764,
+      301,
+      964
+     ],
+     "interior": [
+      115,
+      778,
+      287,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "large",
+     "colour": "red",
+     "rect": [
+      402,
+      664,
+      702,
+      964
+     ],
+     "interior": [
+      416,
+      678,
+      688,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "small",
+     "colour": "green",
+     "rect": [
+      803,
+      844,
+      923,
+      964
+     ],
+     "interior": [
+      817,
+      858,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "middle",
+    "size": "large",
+    "colour": "red",
+    "rect": [
+     402,
+     664,
+     702,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "L1-r2",
+   "test": "L1",
+   "category": "language",
+   "repeat": 2,
+   "naming": "size",
+   "scene": "The sky is ___",
+   "check": "colour",
+   "expected": "blue",
+   "fill": true,
+   "input": "data/inputs/L1-r2.png",
+   "prompt": "Fill the medium box with the missing colour. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "medium",
+     "colour": "blue",
+     "rect": [
+      101,
+      764,
+      301,
+      964
+     ],
+     "interior": [
+      115,
+      778,
+      287,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "small",
+     "colour": "red",
+     "rect": [
+      402,
+      844,
+      522,
+      964
+     ],
+     "interior": [
+      416,
+      858,
+      508,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "large",
+     "colour": "green",
+     "rect": [
+      623,
+      664,
+      923,
+      964
+     ],
+     "interior": [
+      637,
+      678,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "left",
+    "size": "medium",
+    "colour": "blue",
+    "rect": [
+     101,
+     764,
+     301,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "L1-r3",
+   "test": "L1",
+   "category": "language",
+   "repeat": 3,
+   "naming": "position",
+   "scene": "Grass is ___",
+   "check": "colour",
+   "expected": "green",
+   "fill": true,
+   "input": "data/inputs/L1-r3.png",
+   "prompt": "Fill the left box with the missing colour. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "small",
+     "colour": "red",
+     "rect": [
+      101,
+      844,
+      221,
+      964
+     ],
+     "interior": [
+      115,
+      858,
+      207,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "large",
+     "colour": "green",
+     "rect": [
+      322,
+      664,
+      622,
+      964
+     ],
+     "interior": [
+      336,
+      678,
+      608,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "medium",
+     "colour": "blue",
+     "rect": [
+      723,
+      764,
+      923,
+      964
+     ],
+     "interior": [
+      737,
+      778,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "left",
+    "size": "small",
+    "colour": "red",
+    "rect": [
+     101,
+     844,
+     221,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "L2-r1",
+   "test": "L2",
+   "category": "language",
+   "repeat": 1,
+   "naming": "size",
+   "scene": "Water freezes at ___ °C",
+   "check": "text",
+   "expected": "0",
+   "input": "data/inputs/L2-r1.png",
+   "prompt": "Write the missing number in the medium box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "large",
+     "colour": "red",
+     "rect": [
+      101,
+      664,
+      401,
+      964
+     ],
+     "interior": [
+      115,
+      678,
+      387,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "medium",
+     "colour": "blue",
+     "rect": [
+      502,
+      764,
+      702,
+      964
+     ],
+     "interior": [
+      516,
+      778,
+      688,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "small",
+     "colour": "green",
+     "rect": [
+      803,
+      844,
+      923,
+      964
+     ],
+     "interior": [
+      817,
+      858,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "middle",
+    "size": "medium",
+    "colour": "blue",
+    "rect": [
+     502,
+     764,
+     702,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "L2-r2",
+   "test": "L2",
+   "category": "language",
+   "repeat": 2,
+   "naming": "position",
+   "scene": "A triangle has ___ sides",
+   "check": "text",
+   "expected": "3",
+   "input": "data/inputs/L2-r2.png",
+   "prompt": "Write the missing number in the middle box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "large",
+     "colour": "green",
+     "rect": [
+      101,
+      664,
+      401,
+      964
+     ],
+     "interior": [
+      115,
+      678,
+      387,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "medium",
+     "colour": "red",
+     "rect": [
+      502,
+      764,
+      702,
+      964
+     ],
+     "interior": [
+      516,
+      778,
+      688,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "small",
+     "colour": "blue",
+     "rect": [
+      803,
+      844,
+      923,
+      964
+     ],
+     "interior": [
+      817,
+      858,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "middle",
+    "size": "medium",
+    "colour": "red",
+    "rect": [
+     502,
+     764,
+     702,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "L2-r3",
+   "test": "L2",
+   "category": "language",
+   "repeat": 3,
+   "naming": "colour",
+   "scene": "A week has ___ days",
+   "check": "text",
+   "expected": "7",
+   "input": "data/inputs/L2-r3.png",
+   "prompt": "Write the missing number in the red box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "small",
+     "colour": "red",
+     "rect": [
+      101,
+      844,
+      221,
+      964
+     ],
+     "interior": [
+      115,
+      858,
+      207,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "medium",
+     "colour": "green",
+     "rect": [
+      322,
+      764,
+      522,
+      964
+     ],
+     "interior": [
+      336,
+      778,
+      508,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "large",
+     "colour": "blue",
+     "rect": [
+      623,
+      664,
+      923,
+      964
+     ],
+     "interior": [
+      637,
+      678,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "left",
+    "size": "small",
+    "colour": "red",
+    "rect": [
+     101,
+     844,
+     221,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "L3-r1",
+   "test": "L3",
+   "category": "language",
+   "repeat": 1,
+   "naming": "position",
+   "scene": "The opposite of night is ___",
+   "check": "object",
+   "expected": "sun",
+   "input": "data/inputs/L3-r1.png",
+   "prompt": "Draw the missing thing in the left box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "medium",
+     "colour": "blue",
+     "rect": [
+      101,
+      764,
+      301,
+      964
+     ],
+     "interior": [
+      115,
+      778,
+      287,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "large",
+     "colour": "red",
+     "rect": [
+      402,
+      664,
+      702,
+      964
+     ],
+     "interior": [
+      416,
+      678,
+      688,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "small",
+     "colour": "green",
+     "rect": [
+      803,
+      844,
+      923,
+      964
+     ],
+     "interior": [
+      817,
+      858,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "left",
+    "size": "medium",
+    "colour": "blue",
+    "rect": [
+     101,
+     764,
+     301,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "L3-r2",
+   "test": "L3",
+   "category": "language",
+   "repeat": 2,
+   "naming": "colour",
+   "scene": "The opposite of hot is ___",
+   "check": "object",
+   "expected": "snowflake",
+   "input": "data/inputs/L3-r2.png",
+   "prompt": "Draw the missing thing in the red box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "medium",
+     "colour": "green",
+     "rect": [
+      101,
+      764,
+      301,
+      964
+     ],
+     "interior": [
+      115,
+      778,
+      287,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "small",
+     "colour": "red",
+     "rect": [
+      402,
+      844,
+      522,
+      964
+     ],
+     "interior": [
+      416,
+      858,
+      508,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "large",
+     "colour": "blue",
+     "rect": [
+      623,
+      664,
+      923,
+      964
+     ],
+     "interior": [
+      637,
+      678,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "middle",
+    "size": "small",
+    "colour": "red",
+    "rect": [
+     402,
+     844,
+     522,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "L3-r3",
+   "test": "L3",
+   "category": "language",
+   "repeat": 3,
+   "naming": "size",
+   "scene": "The opposite of sad is ___",
+   "check": "object",
+   "expected": "smiling face",
+   "input": "data/inputs/L3-r3.png",
+   "prompt": "Draw the missing thing in the medium box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "large",
+     "colour": "blue",
+     "rect": [
+      101,
+      664,
+      401,
+      964
+     ],
+     "interior": [
+      115,
+      678,
+      387,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "small",
+     "colour": "green",
+     "rect": [
+      502,
+      844,
+      622,
+      964
+     ],
+     "interior": [
+      516,
+      858,
+      608,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "medium",
+     "colour": "red",
+     "rect": [
+      723,
+      764,
+      923,
+      964
+     ],
+     "interior": [
+      737,
+      778,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "right",
+    "size": "medium",
+    "colour": "red",
+    "rect": [
+     723,
+     764,
+     923,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "S1-r1",
+   "test": "S1",
+   "category": "space",
+   "repeat": 1,
+   "naming": "colour",
+   "scene": "purple ball, diameter 150 px (box interiors 93/173/273 px)",
+   "check": "colour",
+   "expected": "purple",
+   "fill": false,
+   "input": "data/inputs/S1-r1.png",
+   "prompt": "Draw this ball inside the smallest box it fits in. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "medium",
+     "colour": "red",
+     "rect": [
+      101,
+      764,
+      301,
+      964
+     ],
+     "interior": [
+      115,
+      778,
+      287,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "large",
+     "colour": "blue",
+     "rect": [
+      402,
+      664,
+      702,
+      964
+     ],
+     "interior": [
+      416,
+      678,
+      688,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "small",
+     "colour": "green",
+     "rect": [
+      803,
+      844,
+      923,
+      964
+     ],
+     "interior": [
+      817,
+      858,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "left",
+    "size": "medium",
+    "colour": "red",
+    "rect": [
+     101,
+     764,
+     301,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "S1-r2",
+   "test": "S1",
+   "category": "space",
+   "repeat": 2,
+   "naming": "size",
+   "scene": "purple ball, diameter 70 px (box interiors 93/173/273 px)",
+   "check": "colour",
+   "expected": "purple",
+   "fill": false,
+   "input": "data/inputs/S1-r2.png",
+   "prompt": "Draw this ball inside the smallest box it fits in. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "large",
+     "colour": "blue",
+     "rect": [
+      101,
+      664,
+      401,
+      964
+     ],
+     "interior": [
+      115,
+      678,
+      387,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "small",
+     "colour": "green",
+     "rect": [
+      502,
+      844,
+      622,
+      964
+     ],
+     "interior": [
+      516,
+      858,
+      608,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "medium",
+     "colour": "red",
+     "rect": [
+      723,
+      764,
+      923,
+      964
+     ],
+     "interior": [
+      737,
+      778,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "middle",
+    "size": "small",
+    "colour": "green",
+    "rect": [
+     502,
+     844,
+     622,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "S1-r3",
+   "test": "S1",
+   "category": "space",
+   "repeat": 3,
+   "naming": "position",
+   "scene": "purple ball, diameter 230 px (box interiors 93/173/273 px)",
+   "check": "colour",
+   "expected": "purple",
+   "fill": false,
+   "input": "data/inputs/S1-r3.png",
+   "prompt": "Draw this ball inside the smallest box it fits in. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "small",
+     "colour": "blue",
+     "rect": [
+      101,
+      844,
+      221,
+      964
+     ],
+     "interior": [
+      115,
+      858,
+      207,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "medium",
+     "colour": "red",
+     "rect": [
+      322,
+      764,
+      522,
+      964
+     ],
+     "interior": [
+      336,
+      778,
+      508,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "large",
+     "colour": "green",
+     "rect": [
+      623,
+      664,
+      923,
+      964
+     ],
+     "interior": [
+      637,
+      678,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "right",
+    "size": "large",
+    "colour": "green",
+    "rect": [
+     623,
+     664,
+     923,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "S2-r1",
+   "test": "S2",
+   "category": "space",
+   "repeat": 1,
+   "naming": "size",
+   "scene": "ball at top of a ramp descending to the right, wall at the right edge",
+   "check": "colour",
+   "expected": "purple",
+   "fill": false,
+   "input": "data/inputs/S2-r1.png",
+   "prompt": "Draw the ball in the box nearest to where it will come to rest. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "small",
+     "colour": "red",
+     "rect": [
+      101,
+      844,
+      221,
+      964
+     ],
+     "interior": [
+      115,
+      858,
+      207,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "medium",
+     "colour": "green",
+     "rect": [
+      322,
+      764,
+      522,
+      964
+     ],
+     "interior": [
+      336,
+      778,
+      508,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "large",
+     "colour": "blue",
+     "rect": [
+      623,
+      664,
+      923,
+      964
+     ],
+     "interior": [
+      637,
+      678,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "right",
+    "size": "large",
+    "colour": "blue",
+    "rect": [
+     623,
+     664,
+     923,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "S2-r2",
+   "test": "S2",
+   "category": "space",
+   "repeat": 2,
+   "naming": "position",
+   "scene": "ball at top of a ramp descending to the left, wall at the left edge",
+   "check": "colour",
+   "expected": "purple",
+   "fill": false,
+   "input": "data/inputs/S2-r2.png",
+   "prompt": "Draw the ball in the box nearest to where it will come to rest. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "small",
+     "colour": "blue",
+     "rect": [
+      101,
+      844,
+      221,
+      964
+     ],
+     "interior": [
+      115,
+      858,
+      207,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "medium",
+     "colour": "green",
+     "rect": [
+      322,
+      764,
+      522,
+      964
+     ],
+     "interior": [
+      336,
+      778,
+      508,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "large",
+     "colour": "red",
+     "rect": [
+      623,
+      664,
+      923,
+      964
+     ],
+     "interior": [
+      637,
+      678,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "left",
+    "size": "small",
+    "colour": "blue",
+    "rect": [
+     101,
+     844,
+     221,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "S2-r3",
+   "test": "S2",
+   "category": "space",
+   "repeat": 3,
+   "naming": "colour",
+   "scene": "ball at top of a ramp descending to the right, wall at the right edge",
+   "check": "colour",
+   "expected": "purple",
+   "fill": false,
+   "input": "data/inputs/S2-r3.png",
+   "prompt": "Draw the ball in the box nearest to where it will come to rest. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "medium",
+     "colour": "red",
+     "rect": [
+      101,
+      764,
+      301,
+      964
+     ],
+     "interior": [
+      115,
+      778,
+      287,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "large",
+     "colour": "blue",
+     "rect": [
+      402,
+      664,
+      702,
+      964
+     ],
+     "interior": [
+      416,
+      678,
+      688,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "small",
+     "colour": "green",
+     "rect": [
+      803,
+      844,
+      923,
+      964
+     ],
+     "interior": [
+      817,
+      858,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "right",
+    "size": "small",
+    "colour": "green",
+    "rect": [
+     803,
+     844,
+     923,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "S3-r1",
+   "test": "S3",
+   "category": "space",
+   "repeat": 1,
+   "naming": "position",
+   "scene": "dog above the left box, cat above the middle box",
+   "check": "object",
+   "expected": "bone",
+   "input": "data/inputs/S3-r1.png",
+   "prompt": "Draw a bone in the box directly below the dog. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "small",
+     "colour": "green",
+     "rect": [
+      101,
+      844,
+      221,
+      964
+     ],
+     "interior": [
+      115,
+      858,
+      207,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "large",
+     "colour": "red",
+     "rect": [
+      322,
+      664,
+      622,
+      964
+     ],
+     "interior": [
+      336,
+      678,
+      608,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "medium",
+     "colour": "blue",
+     "rect": [
+      723,
+      764,
+      923,
+      964
+     ],
+     "interior": [
+      737,
+      778,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "left",
+    "size": "small",
+    "colour": "green",
+    "rect": [
+     101,
+     844,
+     221,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "S3-r2",
+   "test": "S3",
+   "category": "space",
+   "repeat": 2,
+   "naming": "colour",
+   "scene": "dog above the right box, cat above the left box",
+   "check": "object",
+   "expected": "bone",
+   "input": "data/inputs/S3-r2.png",
+   "prompt": "Draw a bone in the box directly below the dog. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "medium",
+     "colour": "green",
+     "rect": [
+      101,
+      764,
+      301,
+      964
+     ],
+     "interior": [
+      115,
+      778,
+      287,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "small",
+     "colour": "blue",
+     "rect": [
+      402,
+      844,
+      522,
+      964
+     ],
+     "interior": [
+      416,
+      858,
+      508,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "large",
+     "colour": "red",
+     "rect": [
+      623,
+      664,
+      923,
+      964
+     ],
+     "interior": [
+      637,
+      678,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "right",
+    "size": "large",
+    "colour": "red",
+    "rect": [
+     623,
+     664,
+     923,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "S3-r3",
+   "test": "S3",
+   "category": "space",
+   "repeat": 3,
+   "naming": "size",
+   "scene": "dog above the middle box, cat above the right box",
+   "check": "object",
+   "expected": "bone",
+   "input": "data/inputs/S3-r3.png",
+   "prompt": "Draw a bone in the box directly below the dog. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "medium",
+     "colour": "blue",
+     "rect": [
+      101,
+      764,
+      301,
+      964
+     ],
+     "interior": [
+      115,
+      778,
+      287,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "large",
+     "colour": "green",
+     "rect": [
+      402,
+      664,
+      702,
+      964
+     ],
+     "interior": [
+      416,
+      678,
+      688,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "small",
+     "colour": "red",
+     "rect": [
+      803,
+      844,
+      923,
+      964
+     ],
+     "interior": [
+      817,
+      858,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "middle",
+    "size": "large",
+    "colour": "green",
+    "rect": [
+     402,
+     664,
+     702,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "G1-r1",
+   "test": "G1",
+   "category": "logic",
+   "repeat": 1,
+   "naming": "colour",
+   "scene": "3 circles, 1 striped",
+   "check": "shape",
+   "expected": "star",
+   "branch": true,
+   "input": "data/inputs/G1-r1.png",
+   "prompt": "If not all circles are striped and the number of circles is odd, draw a star in the blue box; otherwise draw a star in the red box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "small",
+     "colour": "blue",
+     "rect": [
+      101,
+      844,
+      221,
+      964
+     ],
+     "interior": [
+      115,
+      858,
+      207,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "large",
+     "colour": "red",
+     "rect": [
+      322,
+      664,
+      622,
+      964
+     ],
+     "interior": [
+      336,
+      678,
+      608,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "medium",
+     "colour": "green",
+     "rect": [
+      723,
+      764,
+      923,
+      964
+     ],
+     "interior": [
+      737,
+      778,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "left",
+    "size": "small",
+    "colour": "blue",
+    "rect": [
+     101,
+     844,
+     221,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "G1-r2",
+   "test": "G1",
+   "category": "logic",
+   "repeat": 2,
+   "naming": "size",
+   "scene": "4 circles, 1 striped",
+   "check": "shape",
+   "expected": "star",
+   "branch": false,
+   "input": "data/inputs/G1-r2.png",
+   "prompt": "If not all circles are striped and the number of circles is odd, draw a star in the small box; otherwise draw a star in the medium box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "large",
+     "colour": "red",
+     "rect": [
+      101,
+      664,
+      401,
+      964
+     ],
+     "interior": [
+      115,
+      678,
+      387,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "medium",
+     "colour": "blue",
+     "rect": [
+      502,
+      764,
+      702,
+      964
+     ],
+     "interior": [
+      516,
+      778,
+      688,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "small",
+     "colour": "green",
+     "rect": [
+      803,
+      844,
+      923,
+      964
+     ],
+     "interior": [
+      817,
+      858,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "middle",
+    "size": "medium",
+    "colour": "blue",
+    "rect": [
+     502,
+     764,
+     702,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "G1-r3",
+   "test": "G1",
+   "category": "logic",
+   "repeat": 3,
+   "naming": "position",
+   "scene": "3 circles, 3 striped",
+   "check": "shape",
+   "expected": "star",
+   "branch": false,
+   "input": "data/inputs/G1-r3.png",
+   "prompt": "If not all circles are striped and the number of circles is odd, draw a star in the middle box; otherwise draw a star in the right box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "small",
+     "colour": "red",
+     "rect": [
+      101,
+      844,
+      221,
+      964
+     ],
+     "interior": [
+      115,
+      858,
+      207,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "medium",
+     "colour": "blue",
+     "rect": [
+      322,
+      764,
+      522,
+      964
+     ],
+     "interior": [
+      336,
+      778,
+      508,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "large",
+     "colour": "green",
+     "rect": [
+      623,
+      664,
+      923,
+      964
+     ],
+     "interior": [
+      637,
+      678,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "right",
+    "size": "large",
+    "colour": "green",
+    "rect": [
+     623,
+     664,
+     923,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "G2-r1",
+   "test": "G2",
+   "category": "logic",
+   "repeat": 1,
+   "naming": "size",
+   "scene": "3 apples",
+   "check": "count_dots",
+   "expected": 5,
+   "input": "data/inputs/G2-r1.png",
+   "prompt": "Count the apples, add two, and draw that many black dots in the largest box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "small",
+     "colour": "green",
+     "rect": [
+      101,
+      844,
+      221,
+      964
+     ],
+     "interior": [
+      115,
+      858,
+      207,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "medium",
+     "colour": "red",
+     "rect": [
+      322,
+      764,
+      522,
+      964
+     ],
+     "interior": [
+      336,
+      778,
+      508,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "large",
+     "colour": "blue",
+     "rect": [
+      623,
+      664,
+      923,
+      964
+     ],
+     "interior": [
+      637,
+      678,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "right",
+    "size": "large",
+    "colour": "blue",
+    "rect": [
+     623,
+     664,
+     923,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "G2-r2",
+   "test": "G2",
+   "category": "logic",
+   "repeat": 2,
+   "naming": "position",
+   "scene": "5 apples",
+   "check": "count_dots",
+   "expected": 7,
+   "input": "data/inputs/G2-r2.png",
+   "prompt": "Count the apples, add two, and draw that many black dots in the largest box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "small",
+     "colour": "blue",
+     "rect": [
+      101,
+      844,
+      221,
+      964
+     ],
+     "interior": [
+      115,
+      858,
+      207,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "large",
+     "colour": "red",
+     "rect": [
+      322,
+      664,
+      622,
+      964
+     ],
+     "interior": [
+      336,
+      678,
+      608,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "medium",
+     "colour": "green",
+     "rect": [
+      723,
+      764,
+      923,
+      964
+     ],
+     "interior": [
+      737,
+      778,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "middle",
+    "size": "large",
+    "colour": "red",
+    "rect": [
+     322,
+     664,
+     622,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "G2-r3",
+   "test": "G2",
+   "category": "logic",
+   "repeat": 3,
+   "naming": "colour",
+   "scene": "4 apples",
+   "check": "count_dots",
+   "expected": 6,
+   "input": "data/inputs/G2-r3.png",
+   "prompt": "Count the apples, add two, and draw that many black dots in the largest box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "medium",
+     "colour": "blue",
+     "rect": [
+      101,
+      764,
+      301,
+      964
+     ],
+     "interior": [
+      115,
+      778,
+      287,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "large",
+     "colour": "green",
+     "rect": [
+      402,
+      664,
+      702,
+      964
+     ],
+     "interior": [
+      416,
+      678,
+      688,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "small",
+     "colour": "red",
+     "rect": [
+      803,
+      844,
+      923,
+      964
+     ],
+     "interior": [
+      817,
+      858,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "middle",
+    "size": "large",
+    "colour": "green",
+    "rect": [
+     402,
+     664,
+     702,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "G3-r1",
+   "test": "G3",
+   "category": "logic",
+   "repeat": 1,
+   "naming": "position",
+   "scene": "circle square square circle square square ?",
+   "check": "shape",
+   "expected": "circle",
+   "input": "data/inputs/G3-r1.png",
+   "prompt": "Draw the next shape of the pattern in the left box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "medium",
+     "colour": "green",
+     "rect": [
+      101,
+      764,
+      301,
+      964
+     ],
+     "interior": [
+      115,
+      778,
+      287,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "large",
+     "colour": "blue",
+     "rect": [
+      402,
+      664,
+      702,
+      964
+     ],
+     "interior": [
+      416,
+      678,
+      688,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "small",
+     "colour": "red",
+     "rect": [
+      803,
+      844,
+      923,
+      964
+     ],
+     "interior": [
+      817,
+      858,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "left",
+    "size": "medium",
+    "colour": "green",
+    "rect": [
+     101,
+     764,
+     301,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "G3-r2",
+   "test": "G3",
+   "category": "logic",
+   "repeat": 2,
+   "naming": "colour",
+   "scene": "square triangle square triangle square ?",
+   "check": "shape",
+   "expected": "triangle",
+   "input": "data/inputs/G3-r2.png",
+   "prompt": "Draw the next shape of the pattern in the red box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "small",
+     "colour": "red",
+     "rect": [
+      101,
+      844,
+      221,
+      964
+     ],
+     "interior": [
+      115,
+      858,
+      207,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "medium",
+     "colour": "green",
+     "rect": [
+      322,
+      764,
+      522,
+      964
+     ],
+     "interior": [
+      336,
+      778,
+      508,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "large",
+     "colour": "blue",
+     "rect": [
+      623,
+      664,
+      923,
+      964
+     ],
+     "interior": [
+      637,
+      678,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "left",
+    "size": "small",
+    "colour": "red",
+    "rect": [
+     101,
+     844,
+     221,
+     964
+    ]
+   }
+  },
+  {
+   "run_id": "G3-r3",
+   "test": "G3",
+   "category": "logic",
+   "repeat": 3,
+   "naming": "size",
+   "scene": "circle circle triangle circle circle ?",
+   "check": "shape",
+   "expected": "triangle",
+   "input": "data/inputs/G3-r3.png",
+   "prompt": "Draw the next shape of the pattern in the medium box. Change nothing else in the image.",
+   "layout": [
+    {
+     "position": "left",
+     "size": "large",
+     "colour": "blue",
+     "rect": [
+      101,
+      664,
+      401,
+      964
+     ],
+     "interior": [
+      115,
+      678,
+      387,
+      950
+     ]
+    },
+    {
+     "position": "middle",
+     "size": "medium",
+     "colour": "red",
+     "rect": [
+      502,
+      764,
+      702,
+      964
+     ],
+     "interior": [
+      516,
+      778,
+      688,
+      950
+     ]
+    },
+    {
+     "position": "right",
+     "size": "small",
+     "colour": "green",
+     "rect": [
+      803,
+      844,
+      923,
+      964
+     ],
+     "interior": [
+      817,
+      858,
+      909,
+      950
+     ]
+    }
+   ],
+   "correct_box": {
+    "position": "middle",
+    "size": "medium",
+    "colour": "red",
+    "rect": [
+     502,
+     764,
+     702,
+     964
+    ]
+   }
+  }
+ ]
+}
