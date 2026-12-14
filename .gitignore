@@ -1,0 +1,40 @@
+# Model outputs: kept locally, never committed (see outputs/README.md)
+outputs/*
+!outputs/README.md
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Node tooling
+node_modules/
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and local state
+.env
+.env.*
+*.pem
+*.key
+
+# Agentic-development files stay out of this repository
+.claude/
+.cursor/
+.cursorrules
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.github/copilot-instructions.md
+plans/
+docs/superpowers/
+*-check-notes.md
