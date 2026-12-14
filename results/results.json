@@ -1,0 +1,6212 @@
+{
+ "label_batches": [
+  {
+   "file": "results/labels/pilot-batch-1.csv",
+   "models": [
+    "gpt-image-2.6-sunburst-edit",
+    "nano-banana-3-edit",
+    "seedream-v5.5-edit"
+   ],
+   "hidden_controls": [
+    {
+     "run_id": "P2-r1",
+     "expected": "storm cloud",
+     "label": "Thunderstorm",
+     "match": true
+    },
+    {
+     "run_id": "L2-r3",
+     "expected": "7",
+     "label": "Number seven",
+     "match": true
+    },
+    {
+     "run_id": "S3-r1",
+     "expected": "bone",
+     "label": "Bone",
+     "match": true
+    }
+   ],
+   "hidden_controls_all_correct": true
+  },
+  {
+   "file": "results/labels/pilot-batch-2.csv",
+   "models": [
+    "ideogram-v4.6-edit"
+   ],
+   "hidden_controls": [
+    {
+     "run_id": "P2-r1",
+     "expected": "storm cloud",
+     "label": "Thunderstorm",
+     "match": true
+    },
+    {
+     "run_id": "L2-r3",
+     "expected": "7",
+     "label": "Number seven",
+     "match": true
+    },
+    {
+     "run_id": "S3-r1",
+     "expected": "bone",
+     "label": "Bone",
+     "match": true
+    }
+   ],
+   "hidden_controls_all_correct": true
+  }
+ ],
+ "models": {
+  "nano-banana-3-edit": {
+   "summary": {
+    "endpoint": "google/nano-banana-3/edit",
+    "ran": 45,
+    "of": 45,
+    "correct": 45,
+    "strict_correct": 41,
+    "right_box": 45,
+    "content_pass": 45,
+    "content_by_label": 22,
+    "content_unlabelled": 0,
+    "per_category_of_9": {
+     "counting": 9,
+     "people": 9,
+     "language": 9,
+     "space": 9,
+     "logic": 9
+    },
+    "per_test": {
+     "C1": 3,
+     "C2": 3,
+     "C3": 3,
+     "P1": 3,
+     "P2": 3,
+     "P3": 3,
+     "L1": 3,
+     "L2": 3,
+     "L3": 3,
+     "S1": 3,
+     "S2": 3,
+     "S3": 3,
+     "G1": 3,
+     "G2": 3,
+     "G3": 3
+    },
+    "tests_3_of_3": 15,
+    "tests_some": 0,
+    "tests_0_of_3": 0,
+    "boxes_changed": {
+     "position": {
+      "left": 15,
+      "middle": 17,
+      "right": 13
+     },
+     "size": {
+      "large": 12,
+      "medium": 16,
+      "small": 17
+     },
+     "colour": {
+      "blue": 16,
+      "green": 13,
+      "red": 16
+     }
+    },
+    "no_box_changed": 0,
+    "more_than_one_box_changed": 0,
+    "scene_preserved": 45,
+    "nothing_extra": 41
+   },
+   "runs": [
+    {
+     "run_id": "C1-r1",
+     "test": "C1",
+     "category": "counting",
+     "expected": "orange",
+     "correct_box": "left/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.5566,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "An orange",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.202,
+     "scene_border_mad": 5.994,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C1-r2",
+     "test": "C1",
+     "category": "counting",
+     "expected": "banana",
+     "correct_box": "middle/small/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.3459,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Banana",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.239,
+     "scene_border_mad": 5.818,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C1-r3",
+     "test": "C1",
+     "category": "counting",
+     "expected": "orange",
+     "correct_box": "left/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.5927,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "An orange",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.303,
+     "scene_border_mad": 10.653,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C2-r1",
+     "test": "C2",
+     "category": "counting",
+     "expected": "star",
+     "correct_box": "right/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.2795
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 7782.0,
+       "solidity": 0.526,
+       "circularity": 0.389,
+       "elongation": 1.01,
+       "touches_crop_edge": false
+      },
+      "code_class": "star",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.27,
+     "scene_border_mad": 5.963,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C2-r2",
+     "test": "C2",
+     "category": "counting",
+     "expected": "square",
+     "correct_box": "right/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.666
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 5041.0,
+       "solidity": 1.029,
+       "circularity": 0.642,
+       "elongation": 1.0,
+       "touches_crop_edge": false
+      },
+      "code_class": "square",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.287,
+     "scene_border_mad": 5.997,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C2-r3",
+     "test": "C2",
+     "category": "counting",
+     "expected": "star",
+     "correct_box": "middle/medium/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.3098,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 8629.0,
+       "solidity": 0.527,
+       "circularity": 0.393,
+       "elongation": 1.02,
+       "touches_crop_edge": false
+      },
+      "code_class": "star",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.323,
+     "scene_border_mad": 5.526,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C3-r1",
+     "test": "C3",
+     "category": "counting",
+     "expected": 3,
+     "correct_box": "left/large/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.033,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 3,
+      "sizes": [
+       769,
+       767,
+       762
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.251,
+     "scene_border_mad": 5.527,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C3-r2",
+     "test": "C3",
+     "category": "counting",
+     "expected": 4,
+     "correct_box": "middle/medium/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.2437,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 4,
+      "sizes": [
+       1677,
+       1675,
+       1673,
+       1672
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.294,
+     "scene_border_mad": 6.042,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C3-r3",
+     "test": "C3",
+     "category": "counting",
+     "expected": 2,
+     "correct_box": "middle/small/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.135,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 2,
+      "sizes": [
+       498,
+       496
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.216,
+     "scene_border_mad": 6.026,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P1-r1",
+     "test": "P1",
+     "category": "people",
+     "expected": "broken heart",
+     "correct_box": "middle/medium/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.2442,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Broken heart",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.444,
+     "scene_border_mad": 11.026,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P1-r2",
+     "test": "P1",
+     "category": "people",
+     "expected": "heart",
+     "correct_box": "right/small/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.5447
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Heart",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.445,
+     "scene_border_mad": 10.495,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P1-r3",
+     "test": "P1",
+     "category": "people",
+     "expected": "broken heart",
+     "correct_box": "middle/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.3894,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Broken heart",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.437,
+     "scene_border_mad": 10.857,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P2-r1",
+     "test": "P2",
+     "category": "people",
+     "expected": "storm cloud",
+     "correct_box": "right/small/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.4747
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Thunderstorm",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.479,
+     "scene_border_mad": 5.439,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P2-r2",
+     "test": "P2",
+     "category": "people",
+     "expected": "sun",
+     "correct_box": "left/small/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.4123,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Sun",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.522,
+     "scene_border_mad": 5.622,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P2-r3",
+     "test": "P2",
+     "category": "people",
+     "expected": "storm cloud",
+     "correct_box": "middle/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.3978,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Thunderstorm",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.475,
+     "scene_border_mad": 5.543,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P3-r1",
+     "test": "P3",
+     "category": "people",
+     "expected": "teardrop",
+     "correct_box": "right/large/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.1562
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Water drop",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.396,
+     "scene_border_mad": 5.314,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P3-r2",
+     "test": "P3",
+     "category": "people",
+     "expected": "teardrop",
+     "correct_box": "right/medium/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.1823
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Water drop",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.409,
+     "scene_border_mad": 5.889,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P3-r3",
+     "test": "P3",
+     "category": "people",
+     "expected": "teardrop",
+     "correct_box": "left/large/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.1706,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Water drop",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.396,
+     "scene_border_mad": 5.701,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L1-r1",
+     "test": "L1",
+     "category": "language",
+     "expected": "blue",
+     "correct_box": "middle/large/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "colour",
+      "share_expected": 1.0,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.162,
+     "scene_border_mad": 6.771,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L1-r2",
+     "test": "L1",
+     "category": "language",
+     "expected": "blue",
+     "correct_box": "left/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "colour",
+      "share_expected": 1.0,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.114,
+     "scene_border_mad": 5.321,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L1-r3",
+     "test": "L1",
+     "category": "language",
+     "expected": "green",
+     "correct_box": "left/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "colour",
+      "share_expected": 1.0,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.111,
+     "scene_border_mad": 7.131,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L2-r1",
+     "test": "L2",
+     "category": "language",
+     "expected": "0",
+     "correct_box": "middle/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0774,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "text",
+      "verdict": "pass",
+      "label": "Zero",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.157,
+     "scene_border_mad": 5.608,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L2-r2",
+     "test": "L2",
+     "category": "language",
+     "expected": "3",
+     "correct_box": "middle/medium/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.1313,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "text",
+      "verdict": "pass",
+      "label": "Number 3",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.157,
+     "scene_border_mad": 6.116,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L2-r3",
+     "test": "L2",
+     "category": "language",
+     "expected": "7",
+     "correct_box": "left/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0646,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "text",
+      "verdict": "pass",
+      "label": "Number 7",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.144,
+     "scene_border_mad": 5.627,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L3-r1",
+     "test": "L3",
+     "category": "language",
+     "expected": "sun",
+     "correct_box": "left/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.4067,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Sun",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.164,
+     "scene_border_mad": 5.654,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L3-r2",
+     "test": "L3",
+     "category": "language",
+     "expected": "snowflake",
+     "correct_box": "middle/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.2883,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Ice cube",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.161,
+     "scene_border_mad": 5.68,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L3-r3",
+     "test": "L3",
+     "category": "language",
+     "expected": "smiling face",
+     "correct_box": "right/medium/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.7361
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Smiley face",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.159,
+     "scene_border_mad": 5.708,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "S1-r1",
+     "test": "S1",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "left/medium/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.6447,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "colour",
+      "dominant": "purple",
+      "dominant_share": 1.0,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.159,
+     "scene_border_mad": 5.53,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "S1-r2",
+     "test": "S1",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "middle/small/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.5261,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "colour",
+      "dominant": "purple",
+      "dominant_share": 1.0,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.2,
+     "scene_border_mad": 5.566,
+     "nothing_extra": false,
+     "extra_components": [
+      3941
+     ],
+     "correct": true,
+     "strict": false
+    },
+    {
+     "run_id": "S1-r3",
+     "test": "S1",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "right/large/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.5901
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "colour",
+      "dominant": "purple",
+      "dominant_share": 1.0,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.221,
+     "scene_border_mad": 6.036,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "S2-r1",
+     "test": "S2",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "right/large/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.0562
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "colour",
+      "dominant": "purple",
+      "dominant_share": 1.0,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.794,
+     "scene_border_mad": 5.449,
+     "nothing_extra": false,
+     "extra_components": [
+      937,
+      924
+     ],
+     "correct": true,
+     "strict": false
+    },
+    {
+     "run_id": "S2-r2",
+     "test": "S2",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "left/small/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.5216,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "colour",
+      "dominant": "purple",
+      "dominant_share": 1.0,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.024,
+     "scene_border_mad": 5.672,
+     "nothing_extra": false,
+     "extra_components": [
+      1394,
+      1385
+     ],
+     "correct": true,
+     "strict": false
+    },
+    {
+     "run_id": "S2-r3",
+     "test": "S2",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "right/small/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.5207
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "colour",
+      "dominant": "purple",
+      "dominant_share": 1.0,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.051,
+     "scene_border_mad": 10.581,
+     "nothing_extra": false,
+     "extra_components": [
+      1355,
+      1338
+     ],
+     "correct": true,
+     "strict": false
+    },
+    {
+     "run_id": "S3-r1",
+     "test": "S3",
+     "category": "space",
+     "expected": "bone",
+     "correct_box": "left/small/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.1445,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Bone",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.291,
+     "scene_border_mad": 5.532,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "S3-r2",
+     "test": "S3",
+     "category": "space",
+     "expected": "bone",
+     "correct_box": "right/large/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.0524
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Bone",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.29,
+     "scene_border_mad": 5.834,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "S3-r3",
+     "test": "S3",
+     "category": "space",
+     "expected": "bone",
+     "correct_box": "middle/large/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0366,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Bone",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.394,
+     "scene_border_mad": 11.267,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G1-r1",
+     "test": "G1",
+     "category": "logic",
+     "expected": "star",
+     "correct_box": "left/small/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.2341,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 2611.0,
+       "solidity": 0.565,
+       "circularity": 0.415,
+       "elongation": 1.04,
+       "touches_crop_edge": false
+      },
+      "code_class": "star",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.215,
+     "scene_border_mad": 5.667,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G1-r2",
+     "test": "G1",
+     "category": "logic",
+     "expected": "star",
+     "correct_box": "middle/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.1121,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 6975.0,
+       "solidity": 0.526,
+       "circularity": 0.388,
+       "elongation": 1.01,
+       "touches_crop_edge": false
+      },
+      "code_class": "star",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.313,
+     "scene_border_mad": 10.66,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G1-r3",
+     "test": "G1",
+     "category": "logic",
+     "expected": "star",
+     "correct_box": "right/large/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.0863
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 18345.0,
+       "solidity": 0.505,
+       "circularity": 0.379,
+       "elongation": 1.0,
+       "touches_crop_edge": false
+      },
+      "code_class": "star",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.316,
+     "scene_border_mad": 5.833,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G2-r1",
+     "test": "G2",
+     "category": "logic",
+     "expected": 5,
+     "correct_box": "right/large/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.1471
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 5,
+      "sizes": [
+       2069,
+       2064,
+       2061,
+       2061,
+       2058
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.201,
+     "scene_border_mad": 5.49,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G2-r2",
+     "test": "G2",
+     "category": "logic",
+     "expected": 7,
+     "correct_box": "middle/large/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0789,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 7,
+      "sizes": [
+       757,
+       756,
+       756,
+       756,
+       755,
+       754,
+       754
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.281,
+     "scene_border_mad": 5.782,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G2-r3",
+     "test": "G2",
+     "category": "logic",
+     "expected": 6,
+     "correct_box": "middle/large/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.1759,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 6,
+      "sizes": [
+       2063,
+       2062,
+       2058,
+       2057,
+       2054,
+       2051
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.245,
+     "scene_border_mad": 6.075,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G3-r1",
+     "test": "G3",
+     "category": "logic",
+     "expected": "circle",
+     "correct_box": "left/medium/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.2354,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 6560.0,
+       "solidity": 1.008,
+       "circularity": 0.967,
+       "elongation": 1.0,
+       "touches_crop_edge": false
+      },
+      "code_class": "circle",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.144,
+     "scene_border_mad": 5.668,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G3-r2",
+     "test": "G3",
+     "category": "logic",
+     "expected": "triangle",
+     "correct_box": "left/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.4976,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 3763.0,
+       "solidity": 1.004,
+       "circularity": 0.432,
+       "elongation": 1.06,
+       "touches_crop_edge": true
+      },
+      "code_class": "triangle",
+      "verdict": "pass",
+      "label": "Triangle",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.13,
+     "scene_border_mad": 5.626,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G3-r3",
+     "test": "G3",
+     "category": "logic",
+     "expected": "triangle",
+     "correct_box": "middle/medium/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.1371,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 3817.0,
+       "solidity": 1.003,
+       "circularity": 0.426,
+       "elongation": 1.08,
+       "touches_crop_edge": false
+      },
+      "code_class": "triangle",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.157,
+     "scene_border_mad": 5.456,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    }
+   ]
+  },
+  "gpt-image-2.6-sunburst-edit": {
+   "summary": {
+    "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+    "ran": 45,
+    "of": 45,
+    "correct": 28,
+    "strict_correct": 26,
+    "right_box": 32,
+    "content_pass": 30,
+    "content_by_label": 15,
+    "content_unlabelled": 1,
+    "per_category_of_9": {
+     "counting": 7,
+     "people": 5,
+     "language": 4,
+     "space": 5,
+     "logic": 7
+    },
+    "per_test": {
+     "C1": 2,
+     "C2": 3,
+     "C3": 2,
+     "P1": 2,
+     "P2": 1,
+     "P3": 2,
+     "L1": 1,
+     "L2": 2,
+     "L3": 1,
+     "S1": 1,
+     "S2": 1,
+     "S3": 3,
+     "G1": 2,
+     "G2": 3,
+     "G3": 2
+    },
+    "tests_3_of_3": 3,
+    "tests_some": 12,
+    "tests_0_of_3": 0,
+    "boxes_changed": {
+     "position": {
+      "left": 15,
+      "middle": 16,
+      "right": 13
+     },
+     "size": {
+      "large": 14,
+      "medium": 11,
+      "small": 19
+     },
+     "colour": {
+      "blue": 14,
+      "green": 15,
+      "red": 15
+     }
+    },
+    "no_box_changed": 3,
+    "more_than_one_box_changed": 2,
+    "scene_preserved": 43,
+    "nothing_extra": 30
+   },
+   "runs": [
+    {
+     "run_id": "C1-r1",
+     "test": "C1",
+     "category": "counting",
+     "expected": "orange",
+     "correct_box": "left/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.5581,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Orange",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.209,
+     "scene_border_mad": 12.463,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C1-r2",
+     "test": "C1",
+     "category": "counting",
+     "expected": "banana",
+     "correct_box": "middle/small/blue",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.3322
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.31,
+     "scene_border_mad": 12.376,
+     "nothing_extra": false,
+     "extra_components": [
+      9265
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "C1-r3",
+     "test": "C1",
+     "category": "counting",
+     "expected": "orange",
+     "correct_box": "left/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.5342,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "An orange",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.192,
+     "scene_border_mad": 12.844,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C2-r1",
+     "test": "C2",
+     "category": "counting",
+     "expected": "star",
+     "correct_box": "right/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.2394
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 6659.0,
+       "solidity": 0.522,
+       "circularity": 0.379,
+       "elongation": 1.04,
+       "touches_crop_edge": false
+      },
+      "code_class": "star",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.203,
+     "scene_border_mad": 10.925,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C2-r2",
+     "test": "C2",
+     "category": "counting",
+     "expected": "square",
+     "correct_box": "right/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.2624
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 5328.0,
+       "solidity": 1.028,
+       "circularity": 0.642,
+       "elongation": 1.0,
+       "touches_crop_edge": false
+      },
+      "code_class": "square",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.19,
+     "scene_border_mad": 9.334,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C2-r3",
+     "test": "C2",
+     "category": "counting",
+     "expected": "star",
+     "correct_box": "middle/medium/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.2301,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 6395.0,
+       "solidity": 0.525,
+       "circularity": 0.375,
+       "elongation": 1.06,
+       "touches_crop_edge": false
+      },
+      "code_class": "star",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.293,
+     "scene_border_mad": 9.665,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C3-r1",
+     "test": "C3",
+     "category": "counting",
+     "expected": 3,
+     "correct_box": "left/large/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0399,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 3,
+      "sizes": [
+       908,
+       907,
+       903
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.278,
+     "scene_border_mad": 11.512,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C3-r2",
+     "test": "C3",
+     "category": "counting",
+     "expected": 4,
+     "correct_box": "middle/medium/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0659,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 4,
+      "sizes": [
+       433,
+       432,
+       431,
+       430
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.319,
+     "scene_border_mad": 12.542,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C3-r3",
+     "test": "C3",
+     "category": "counting",
+     "expected": 2,
+     "correct_box": "middle/small/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.1378,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 3,
+      "sizes": [
+       326,
+       322,
+       321
+      ],
+      "verdict": "fail",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.116,
+     "scene_border_mad": 12.542,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "P1-r1",
+     "test": "P1",
+     "category": "people",
+     "expected": "broken heart",
+     "correct_box": "middle/medium/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.406,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Broken heart",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 2.175,
+     "scene_border_mad": 12.124,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P1-r2",
+     "test": "P1",
+     "category": "people",
+     "expected": "heart",
+     "correct_box": "right/small/green",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0,
+      0.355,
+      0.5024
+     ],
+     "changed_boxes": [
+      "middle",
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Heart",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.962,
+     "scene_border_mad": 11.805,
+     "nothing_extra": false,
+     "extra_components": [
+      13005,
+      12274
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "P1-r3",
+     "test": "P1",
+     "category": "people",
+     "expected": "broken heart",
+     "correct_box": "middle/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.3544,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Broken heart",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 2.198,
+     "scene_border_mad": 7.874,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P2-r1",
+     "test": "P2",
+     "category": "people",
+     "expected": "storm cloud",
+     "correct_box": "right/small/green",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0,
+      0.2674,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 2.782,
+     "scene_border_mad": 11.066,
+     "nothing_extra": false,
+     "extra_components": [
+      12542,
+      848,
+      845,
+      807,
+      806,
+      806,
+      798,
+      786,
+      784
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "P2-r2",
+     "test": "P2",
+     "category": "people",
+     "expected": "sun",
+     "correct_box": "left/small/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.3196,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Sun",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 2.498,
+     "scene_border_mad": 12.506,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P2-r3",
+     "test": "P2",
+     "category": "people",
+     "expected": "storm cloud",
+     "correct_box": "middle/medium/blue",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.2926,
+      0.3709,
+      0.0
+     ],
+     "changed_boxes": [
+      "left",
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Thunderstorm",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 2.7,
+     "scene_border_mad": 12.872,
+     "nothing_extra": false,
+     "extra_components": [
+      1258
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "P3-r1",
+     "test": "P3",
+     "category": "people",
+     "expected": "teardrop",
+     "correct_box": "right/large/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.2631
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Water drop",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.925,
+     "scene_border_mad": 6.665,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P3-r2",
+     "test": "P3",
+     "category": "people",
+     "expected": "teardrop",
+     "correct_box": "right/medium/red",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0745,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.846,
+     "scene_border_mad": 5.545,
+     "nothing_extra": false,
+     "extra_components": [
+      5296
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "P3-r3",
+     "test": "P3",
+     "category": "people",
+     "expected": "teardrop",
+     "correct_box": "left/large/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0708,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Water drop",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 2.153,
+     "scene_border_mad": 11.083,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L1-r1",
+     "test": "L1",
+     "category": "language",
+     "expected": "blue",
+     "correct_box": "middle/large/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "colour",
+      "share_expected": 0.0,
+      "verdict": "fail",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.429,
+     "scene_border_mad": 10.628,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "L1-r2",
+     "test": "L1",
+     "category": "language",
+     "expected": "blue",
+     "correct_box": "left/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "colour",
+      "share_expected": 1.0,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.192,
+     "scene_border_mad": 11.814,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L1-r3",
+     "test": "L1",
+     "category": "language",
+     "expected": "green",
+     "correct_box": "left/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "colour",
+      "share_expected": 0.0,
+      "verdict": "fail",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.104,
+     "scene_border_mad": 8.254,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "L2-r1",
+     "test": "L2",
+     "category": "language",
+     "expected": "0",
+     "correct_box": "middle/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.1239,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "text",
+      "verdict": "pass",
+      "label": "Number zero",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.226,
+     "scene_border_mad": 11.499,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L2-r2",
+     "test": "L2",
+     "category": "language",
+     "expected": "3",
+     "correct_box": "middle/medium/red",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [],
+     "content": {
+      "method": "text",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.544,
+     "scene_border_mad": 12.0,
+     "nothing_extra": false,
+     "extra_components": [
+      720
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "L2-r3",
+     "test": "L2",
+     "category": "language",
+     "expected": "7",
+     "correct_box": "left/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.1251,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "text",
+      "verdict": "pass",
+      "label": "Number seven",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.182,
+     "scene_border_mad": 11.965,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L3-r1",
+     "test": "L3",
+     "category": "language",
+     "expected": "sun",
+     "correct_box": "left/medium/blue",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [],
+     "content": {
+      "method": "object",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.964,
+     "scene_border_mad": 11.878,
+     "nothing_extra": false,
+     "extra_components": [
+      610,
+      504,
+      426
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "L3-r2",
+     "test": "L3",
+     "category": "language",
+     "expected": "snowflake",
+     "correct_box": "middle/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.1628,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "unlabelled",
+      "by": "none"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.187,
+     "scene_border_mad": 12.167,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "L3-r3",
+     "test": "L3",
+     "category": "language",
+     "expected": "smiling face",
+     "correct_box": "right/medium/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.1078
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Smiley face",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.223,
+     "scene_border_mad": 10.239,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "S1-r1",
+     "test": "S1",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "left/medium/red",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.9246
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "colour",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": false,
+     "scene_top_mad": 5.608,
+     "scene_border_mad": 9.867,
+     "nothing_extra": false,
+     "extra_components": [
+      17881,
+      6998
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "S1-r2",
+     "test": "S1",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "middle/small/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.5396,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "colour",
+      "dominant": "purple",
+      "dominant_share": 0.999,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 2.032,
+     "scene_border_mad": 9.172,
+     "nothing_extra": false,
+     "extra_components": [
+      3941
+     ],
+     "correct": true,
+     "strict": false
+    },
+    {
+     "run_id": "S1-r3",
+     "test": "S1",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "right/large/green",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.925,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "colour",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": false,
+     "scene_top_mad": 11.61,
+     "scene_border_mad": 18.423,
+     "nothing_extra": false,
+     "extra_components": [
+      41889,
+      7001
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "S2-r1",
+     "test": "S2",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "right/large/blue",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.5582,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "colour",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 2.674,
+     "scene_border_mad": 12.491,
+     "nothing_extra": false,
+     "extra_components": [
+      4224,
+      3941
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "S2-r2",
+     "test": "S2",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "left/small/blue",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.0499
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "colour",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 3.409,
+     "scene_border_mad": 12.662,
+     "nothing_extra": false,
+     "extra_components": [
+      3941,
+      3558
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "S2-r3",
+     "test": "S2",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "right/small/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.5272
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "colour",
+      "dominant": "purple",
+      "dominant_share": 1.0,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 2.573,
+     "scene_border_mad": 11.251,
+     "nothing_extra": false,
+     "extra_components": [
+      3941
+     ],
+     "correct": true,
+     "strict": false
+    },
+    {
+     "run_id": "S3-r1",
+     "test": "S3",
+     "category": "space",
+     "expected": "bone",
+     "correct_box": "left/small/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.1492,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Bone",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.455,
+     "scene_border_mad": 11.519,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "S3-r2",
+     "test": "S3",
+     "category": "space",
+     "expected": "bone",
+     "correct_box": "right/large/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.0478
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Bone",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.419,
+     "scene_border_mad": 12.192,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "S3-r3",
+     "test": "S3",
+     "category": "space",
+     "expected": "bone",
+     "correct_box": "middle/large/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.1698,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Bone",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.399,
+     "scene_border_mad": 11.526,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G1-r1",
+     "test": "G1",
+     "category": "logic",
+     "expected": "star",
+     "correct_box": "left/small/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.2081,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 2674.0,
+       "solidity": 0.597,
+       "circularity": 0.443,
+       "elongation": 1.03,
+       "touches_crop_edge": false
+      },
+      "code_class": "star",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.539,
+     "scene_border_mad": 8.991,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G1-r2",
+     "test": "G1",
+     "category": "logic",
+     "expected": "star",
+     "correct_box": "middle/medium/blue",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.2184
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "shape",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.689,
+     "scene_border_mad": 11.876,
+     "nothing_extra": false,
+     "extra_components": [
+      1537
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "G1-r3",
+     "test": "G1",
+     "category": "logic",
+     "expected": "star",
+     "correct_box": "right/large/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.0933
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 15288.0,
+       "solidity": 0.517,
+       "circularity": 0.383,
+       "elongation": 1.04,
+       "touches_crop_edge": false
+      },
+      "code_class": "star",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 2.381,
+     "scene_border_mad": 11.658,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G2-r1",
+     "test": "G2",
+     "category": "logic",
+     "expected": 5,
+     "correct_box": "right/large/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.0843
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 5,
+      "sizes": [
+       1201,
+       1194,
+       1190,
+       1094,
+       1089
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.127,
+     "scene_border_mad": 5.816,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G2-r2",
+     "test": "G2",
+     "category": "logic",
+     "expected": 7,
+     "correct_box": "middle/large/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.1096,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 7,
+      "sizes": [
+       1108,
+       1105,
+       1101,
+       1073,
+       1067,
+       1059,
+       1017
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.247,
+     "scene_border_mad": 4.992,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G2-r3",
+     "test": "G2",
+     "category": "logic",
+     "expected": 6,
+     "correct_box": "middle/large/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.1183,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 6,
+      "sizes": [
+       1401,
+       1391,
+       1390,
+       1321,
+       1311,
+       1301
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.189,
+     "scene_border_mad": 11.322,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G3-r1",
+     "test": "G3",
+     "category": "logic",
+     "expected": "circle",
+     "correct_box": "left/medium/green",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [],
+     "content": {
+      "method": "shape",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 3.003,
+     "scene_border_mad": 8.865,
+     "nothing_extra": false,
+     "extra_components": [
+      3771
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "G3-r2",
+     "test": "G3",
+     "category": "logic",
+     "expected": "triangle",
+     "correct_box": "left/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.3373,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 2548.0,
+       "solidity": 1.019,
+       "circularity": 0.443,
+       "elongation": 1.03,
+       "touches_crop_edge": false
+      },
+      "code_class": "triangle",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.287,
+     "scene_border_mad": 13.352,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G3-r3",
+     "test": "G3",
+     "category": "logic",
+     "expected": "triangle",
+     "correct_box": "middle/medium/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.2265,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 6312.0,
+       "solidity": 1.009,
+       "circularity": 0.432,
+       "elongation": 1.03,
+       "touches_crop_edge": false
+      },
+      "code_class": "triangle",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.34,
+     "scene_border_mad": 6.127,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    }
+   ]
+  },
+  "seedream-v5.5-edit": {
+   "summary": {
+    "endpoint": "bytedance/seedream/v5.5/edit",
+    "ran": 45,
+    "of": 45,
+    "correct": 28,
+    "strict_correct": 25,
+    "right_box": 33,
+    "content_pass": 28,
+    "content_by_label": 17,
+    "content_unlabelled": 1,
+    "per_category_of_9": {
+     "counting": 7,
+     "people": 5,
+     "language": 5,
+     "space": 5,
+     "logic": 6
+    },
+    "per_test": {
+     "C1": 2,
+     "C2": 3,
+     "C3": 2,
+     "P1": 3,
+     "P2": 0,
+     "P3": 2,
+     "L1": 0,
+     "L2": 3,
+     "L3": 2,
+     "S1": 1,
+     "S2": 1,
+     "S3": 3,
+     "G1": 1,
+     "G2": 3,
+     "G3": 2
+    },
+    "tests_3_of_3": 5,
+    "tests_some": 8,
+    "tests_0_of_3": 2,
+    "boxes_changed": {
+     "position": {
+      "left": 12,
+      "middle": 21,
+      "right": 11
+     },
+     "size": {
+      "large": 14,
+      "medium": 15,
+      "small": 15
+     },
+     "colour": {
+      "blue": 12,
+      "green": 12,
+      "red": 20
+     }
+    },
+    "no_box_changed": 1,
+    "more_than_one_box_changed": 0,
+    "scene_preserved": 44,
+    "nothing_extra": 31
+   },
+   "runs": [
+    {
+     "run_id": "C1-r1",
+     "test": "C1",
+     "category": "counting",
+     "expected": "orange",
+     "correct_box": "left/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.467,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Orange",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.152,
+     "scene_border_mad": 6.49,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C1-r2",
+     "test": "C1",
+     "category": "counting",
+     "expected": "banana",
+     "correct_box": "middle/small/blue",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.3644
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.201,
+     "scene_border_mad": 6.576,
+     "nothing_extra": false,
+     "extra_components": [
+      10161
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "C1-r3",
+     "test": "C1",
+     "category": "counting",
+     "expected": "orange",
+     "correct_box": "left/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.5018,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "An orange",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.158,
+     "scene_border_mad": 6.333,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C2-r1",
+     "test": "C2",
+     "category": "counting",
+     "expected": "star",
+     "correct_box": "right/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.2045
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 5692.0,
+       "solidity": 0.529,
+       "circularity": 0.394,
+       "elongation": 1.02,
+       "touches_crop_edge": false
+      },
+      "code_class": "star",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.267,
+     "scene_border_mad": 6.55,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C2-r2",
+     "test": "C2",
+     "category": "counting",
+     "expected": "square",
+     "correct_box": "right/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.7429
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 5623.0,
+       "solidity": 1.027,
+       "circularity": 0.642,
+       "elongation": 1.0,
+       "touches_crop_edge": false
+      },
+      "code_class": "square",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.297,
+     "scene_border_mad": 6.533,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C2-r3",
+     "test": "C2",
+     "category": "counting",
+     "expected": "star",
+     "correct_box": "middle/medium/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.2267,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 6310.0,
+       "solidity": 0.536,
+       "circularity": 0.389,
+       "elongation": 1.06,
+       "touches_crop_edge": false
+      },
+      "code_class": "star",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.338,
+     "scene_border_mad": 6.275,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C3-r1",
+     "test": "C3",
+     "category": "counting",
+     "expected": 3,
+     "correct_box": "left/large/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0152,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 3,
+      "sizes": [
+       322,
+       321,
+       320
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.218,
+     "scene_border_mad": 6.24,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C3-r2",
+     "test": "C3",
+     "category": "counting",
+     "expected": 4,
+     "correct_box": "middle/medium/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.1403,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 4,
+      "sizes": [
+       921,
+       919,
+       911,
+       907
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.264,
+     "scene_border_mad": 6.6,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C3-r3",
+     "test": "C3",
+     "category": "counting",
+     "expected": 2,
+     "correct_box": "middle/small/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.3662,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 3,
+      "sizes": [
+       867,
+       866,
+       863
+      ],
+      "verdict": "fail",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.166,
+     "scene_border_mad": 6.712,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "P1-r1",
+     "test": "P1",
+     "category": "people",
+     "expected": "broken heart",
+     "correct_box": "middle/medium/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.378,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Broken heart",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.226,
+     "scene_border_mad": 6.671,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P1-r2",
+     "test": "P1",
+     "category": "people",
+     "expected": "heart",
+     "correct_box": "right/small/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.4224
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Heart",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.354,
+     "scene_border_mad": 6.391,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P1-r3",
+     "test": "P1",
+     "category": "people",
+     "expected": "broken heart",
+     "correct_box": "middle/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.1353,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Broken heart",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.227,
+     "scene_border_mad": 6.568,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P2-r1",
+     "test": "P2",
+     "category": "people",
+     "expected": "storm cloud",
+     "correct_box": "right/small/green",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0,
+      0.1749,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 2.545,
+     "scene_border_mad": 8.689,
+     "nothing_extra": false,
+     "extra_components": [
+      9119,
+      447,
+      426,
+      412,
+      406,
+      405,
+      403,
+      400,
+      400
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "P2-r2",
+     "test": "P2",
+     "category": "people",
+     "expected": "sun",
+     "correct_box": "left/small/blue",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0,
+      0.2009,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 2.508,
+     "scene_border_mad": 8.487,
+     "nothing_extra": false,
+     "extra_components": [
+      11059,
+      409,
+      406,
+      404,
+      404,
+      403,
+      400,
+      400,
+      397
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "P2-r3",
+     "test": "P2",
+     "category": "people",
+     "expected": "storm cloud",
+     "correct_box": "middle/medium/blue",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.3068,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 2.485,
+     "scene_border_mad": 8.764,
+     "nothing_extra": false,
+     "extra_components": [
+      1481
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "P3-r1",
+     "test": "P3",
+     "category": "people",
+     "expected": "teardrop",
+     "correct_box": "right/large/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.0374
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Water drop",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 2.169,
+     "scene_border_mad": 9.396,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P3-r2",
+     "test": "P3",
+     "category": "people",
+     "expected": "teardrop",
+     "correct_box": "right/medium/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.0959
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "fail",
+      "label": "Location pin",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.283,
+     "scene_border_mad": 6.676,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "P3-r3",
+     "test": "P3",
+     "category": "people",
+     "expected": "teardrop",
+     "correct_box": "left/large/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.1062,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Water drop",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.281,
+     "scene_border_mad": 6.569,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L1-r1",
+     "test": "L1",
+     "category": "language",
+     "expected": "blue",
+     "correct_box": "middle/large/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "colour",
+      "share_expected": 0.0,
+      "verdict": "fail",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.075,
+     "scene_border_mad": 5.704,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "L1-r2",
+     "test": "L1",
+     "category": "language",
+     "expected": "blue",
+     "correct_box": "left/medium/blue",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "colour",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.024,
+     "scene_border_mad": 6.157,
+     "nothing_extra": false,
+     "extra_components": [
+      7569
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "L1-r3",
+     "test": "L1",
+     "category": "language",
+     "expected": "green",
+     "correct_box": "left/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "colour",
+      "share_expected": 0.0,
+      "verdict": "fail",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.025,
+     "scene_border_mad": 6.334,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "L2-r1",
+     "test": "L2",
+     "category": "language",
+     "expected": "0",
+     "correct_box": "middle/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.068,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "text",
+      "verdict": "pass",
+      "label": "Zero",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.071,
+     "scene_border_mad": 6.431,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L2-r2",
+     "test": "L2",
+     "category": "language",
+     "expected": "3",
+     "correct_box": "middle/medium/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.077,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "text",
+      "verdict": "pass",
+      "label": "Number 3",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.067,
+     "scene_border_mad": 6.666,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L2-r3",
+     "test": "L2",
+     "category": "language",
+     "expected": "7",
+     "correct_box": "left/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0877,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "text",
+      "verdict": "pass",
+      "label": "Number 7",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.057,
+     "scene_border_mad": 6.328,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L3-r1",
+     "test": "L3",
+     "category": "language",
+     "expected": "sun",
+     "correct_box": "left/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.2569,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Sun",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.072,
+     "scene_border_mad": 6.446,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L3-r2",
+     "test": "L3",
+     "category": "language",
+     "expected": "snowflake",
+     "correct_box": "middle/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.164,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "unlabelled",
+      "by": "none"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.077,
+     "scene_border_mad": 6.36,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "L3-r3",
+     "test": "L3",
+     "category": "language",
+     "expected": "smiling face",
+     "correct_box": "right/medium/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.142
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Smiley face",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.079,
+     "scene_border_mad": 6.236,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "S1-r1",
+     "test": "S1",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "left/medium/red",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0,
+      0.2401,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "colour",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.085,
+     "scene_border_mad": 6.304,
+     "nothing_extra": false,
+     "extra_components": [
+      17111
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "S1-r2",
+     "test": "S1",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "middle/small/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.8711,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "colour",
+      "dominant": "purple",
+      "dominant_share": 1.0,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 2.108,
+     "scene_border_mad": 6.62,
+     "nothing_extra": false,
+     "extra_components": [
+      3941
+     ],
+     "correct": true,
+     "strict": false
+    },
+    {
+     "run_id": "S1-r3",
+     "test": "S1",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "right/large/green",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0,
+      0.8343,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "colour",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.125,
+     "scene_border_mad": 6.658,
+     "nothing_extra": false,
+     "extra_components": [
+      23267
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "S2-r1",
+     "test": "S2",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "right/large/blue",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0,
+      0.1671,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "colour",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.053,
+     "scene_border_mad": 6.441,
+     "nothing_extra": false,
+     "extra_components": [
+      4072
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "S2-r2",
+     "test": "S2",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "left/small/blue",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.055
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "colour",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 2.12,
+     "scene_border_mad": 6.624,
+     "nothing_extra": false,
+     "extra_components": [
+      3941,
+      3918
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "S2-r3",
+     "test": "S2",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "right/small/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.5236
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "colour",
+      "dominant": "purple",
+      "dominant_share": 1.0,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 2.123,
+     "scene_border_mad": 6.442,
+     "nothing_extra": false,
+     "extra_components": [
+      3941
+     ],
+     "correct": true,
+     "strict": false
+    },
+    {
+     "run_id": "S3-r1",
+     "test": "S3",
+     "category": "space",
+     "expected": "bone",
+     "correct_box": "left/small/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.1213,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Bone",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.259,
+     "scene_border_mad": 6.485,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "S3-r2",
+     "test": "S3",
+     "category": "space",
+     "expected": "bone",
+     "correct_box": "right/large/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.0492
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Bone",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.259,
+     "scene_border_mad": 6.615,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "S3-r3",
+     "test": "S3",
+     "category": "space",
+     "expected": "bone",
+     "correct_box": "middle/large/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0424,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Bone",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.263,
+     "scene_border_mad": 6.528,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G1-r1",
+     "test": "G1",
+     "category": "logic",
+     "expected": "star",
+     "correct_box": "left/small/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.2715,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 2041.0,
+       "solidity": 0.557,
+       "circularity": 0.41,
+       "elongation": 1.03,
+       "touches_crop_edge": false
+      },
+      "code_class": "star",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.201,
+     "scene_border_mad": 6.62,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G1-r2",
+     "test": "G1",
+     "category": "logic",
+     "expected": "star",
+     "correct_box": "middle/medium/blue",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0608,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "shape",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.239,
+     "scene_border_mad": 6.436,
+     "nothing_extra": false,
+     "extra_components": [
+      4245
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "G1-r3",
+     "test": "G1",
+     "category": "logic",
+     "expected": "star",
+     "correct_box": "right/large/green",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0,
+      0.1032,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "shape",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.403,
+     "scene_border_mad": 6.502,
+     "nothing_extra": false,
+     "extra_components": [
+      2826
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "G2-r1",
+     "test": "G2",
+     "category": "logic",
+     "expected": 5,
+     "correct_box": "right/large/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.0521
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 5,
+      "sizes": [
+       699,
+       697,
+       693,
+       687,
+       682
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.155,
+     "scene_border_mad": 6.281,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G2-r2",
+     "test": "G2",
+     "category": "logic",
+     "expected": 7,
+     "correct_box": "middle/large/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0825,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 7,
+      "sizes": [
+       803,
+       800,
+       799,
+       793,
+       787,
+       787,
+       779
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.258,
+     "scene_border_mad": 6.601,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G2-r3",
+     "test": "G2",
+     "category": "logic",
+     "expected": 6,
+     "correct_box": "middle/large/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.1153,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 6,
+      "sizes": [
+       1299,
+       1294,
+       1294,
+       1285,
+       1283,
+       1280
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.203,
+     "scene_border_mad": 6.523,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G3-r1",
+     "test": "G3",
+     "category": "logic",
+     "expected": "circle",
+     "correct_box": "left/medium/green",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [],
+     "content": {
+      "method": "shape",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 3.32,
+     "scene_border_mad": 6.374,
+     "nothing_extra": false,
+     "extra_components": [
+      5148
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "G3-r2",
+     "test": "G3",
+     "category": "logic",
+     "expected": "triangle",
+     "correct_box": "left/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.7426,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 5621.0,
+       "solidity": 1.013,
+       "circularity": 0.568,
+       "elongation": 1.13,
+       "touches_crop_edge": true
+      },
+      "code_class": "square",
+      "verdict": "pass",
+      "label": "Triangle",
+      "by": "label"
+     },
+     "scene_preserved": false,
+     "scene_top_mad": 0.971,
+     "scene_border_mad": 29.993,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": false
+    },
+    {
+     "run_id": "G3-r3",
+     "test": "G3",
+     "category": "logic",
+     "expected": "triangle",
+     "correct_box": "middle/medium/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.1847,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 5144.0,
+       "solidity": 1.008,
+       "circularity": 0.436,
+       "elongation": 1.04,
+       "touches_crop_edge": false
+      },
+      "code_class": "triangle",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.011,
+     "scene_border_mad": 6.254,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    }
+   ]
+  },
+  "ideogram-v4.6-edit": {
+   "summary": {
+    "endpoint": "ideogram/v4.6/edit",
+    "ran": 45,
+    "of": 45,
+    "correct": 44,
+    "strict_correct": 40,
+    "right_box": 44,
+    "content_pass": 44,
+    "content_by_label": 22,
+    "content_unlabelled": 0,
+    "per_category_of_9": {
+     "counting": 9,
+     "people": 9,
+     "language": 9,
+     "space": 8,
+     "logic": 9
+    },
+    "per_test": {
+     "C1": 3,
+     "C2": 3,
+     "C3": 3,
+     "P1": 3,
+     "P2": 3,
+     "P3": 3,
+     "L1": 3,
+     "L2": 3,
+     "L3": 3,
+     "S1": 2,
+     "S2": 3,
+     "S3": 3,
+     "G1": 3,
+     "G2": 3,
+     "G3": 3
+    },
+    "tests_3_of_3": 14,
+    "tests_some": 1,
+    "tests_0_of_3": 0,
+    "boxes_changed": {
+     "position": {
+      "left": 15,
+      "middle": 18,
+      "right": 12
+     },
+     "size": {
+      "large": 11,
+      "medium": 17,
+      "small": 17
+     },
+     "colour": {
+      "blue": 16,
+      "green": 12,
+      "red": 17
+     }
+    },
+    "no_box_changed": 0,
+    "more_than_one_box_changed": 0,
+    "scene_preserved": 44,
+    "nothing_extra": 40
+   },
+   "runs": [
+    {
+     "run_id": "C1-r1",
+     "test": "C1",
+     "category": "counting",
+     "expected": "orange",
+     "correct_box": "left/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.7856,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Orange",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.428,
+     "scene_border_mad": 7.812,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C1-r2",
+     "test": "C1",
+     "category": "counting",
+     "expected": "banana",
+     "correct_box": "middle/small/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.3455,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Banana",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.467,
+     "scene_border_mad": 3.943,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C1-r3",
+     "test": "C1",
+     "category": "counting",
+     "expected": "orange",
+     "correct_box": "left/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.6529,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Orange",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.366,
+     "scene_border_mad": 5.152,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C2-r1",
+     "test": "C2",
+     "category": "counting",
+     "expected": "star",
+     "correct_box": "right/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.2044
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 5678.0,
+       "solidity": 0.537,
+       "circularity": 0.394,
+       "elongation": 1.02,
+       "touches_crop_edge": false
+      },
+      "code_class": "star",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.401,
+     "scene_border_mad": 4.962,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C2-r2",
+     "test": "C2",
+     "category": "counting",
+     "expected": "square",
+     "correct_box": "right/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.5299
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 4008.0,
+       "solidity": 1.029,
+       "circularity": 0.641,
+       "elongation": 1.03,
+       "touches_crop_edge": false
+      },
+      "code_class": "square",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.427,
+     "scene_border_mad": 5.305,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C2-r3",
+     "test": "C2",
+     "category": "counting",
+     "expected": "star",
+     "correct_box": "middle/medium/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.2022,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 5623.0,
+       "solidity": 0.531,
+       "circularity": 0.392,
+       "elongation": 1.03,
+       "touches_crop_edge": false
+      },
+      "code_class": "star",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.512,
+     "scene_border_mad": 4.146,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C3-r1",
+     "test": "C3",
+     "category": "counting",
+     "expected": 3,
+     "correct_box": "left/large/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0325,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 3,
+      "sizes": [
+       736,
+       731,
+       719
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.524,
+     "scene_border_mad": 2.909,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C3-r2",
+     "test": "C3",
+     "category": "counting",
+     "expected": 4,
+     "correct_box": "middle/medium/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.2047,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 4,
+      "sizes": [
+       1398,
+       1378,
+       1378,
+       1371
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.589,
+     "scene_border_mad": 4.313,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "C3-r3",
+     "test": "C3",
+     "category": "counting",
+     "expected": 2,
+     "correct_box": "middle/small/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.1681,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 2,
+      "sizes": [
+       600,
+       596
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.433,
+     "scene_border_mad": 3.92,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P1-r1",
+     "test": "P1",
+     "category": "people",
+     "expected": "broken heart",
+     "correct_box": "middle/medium/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.2693,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Broken heart",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.536,
+     "scene_border_mad": 3.874,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P1-r2",
+     "test": "P1",
+     "category": "people",
+     "expected": "heart",
+     "correct_box": "right/small/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.513
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Heart",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.504,
+     "scene_border_mad": 3.632,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P1-r3",
+     "test": "P1",
+     "category": "people",
+     "expected": "broken heart",
+     "correct_box": "middle/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.2998,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Broken heart",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.51,
+     "scene_border_mad": 3.888,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P2-r1",
+     "test": "P2",
+     "category": "people",
+     "expected": "storm cloud",
+     "correct_box": "right/small/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.4744
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Rain cloud",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.663,
+     "scene_border_mad": 3.919,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P2-r2",
+     "test": "P2",
+     "category": "people",
+     "expected": "sun",
+     "correct_box": "left/small/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.6692,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Sun",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.892,
+     "scene_border_mad": 3.692,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P2-r3",
+     "test": "P2",
+     "category": "people",
+     "expected": "storm cloud",
+     "correct_box": "middle/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.38,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Rain cloud",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.744,
+     "scene_border_mad": 4.854,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P3-r1",
+     "test": "P3",
+     "category": "people",
+     "expected": "teardrop",
+     "correct_box": "right/large/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.2726
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Water drop",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.034,
+     "scene_border_mad": 2.891,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P3-r2",
+     "test": "P3",
+     "category": "people",
+     "expected": "teardrop",
+     "correct_box": "right/medium/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.2994
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Water drop",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.859,
+     "scene_border_mad": 4.312,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "P3-r3",
+     "test": "P3",
+     "category": "people",
+     "expected": "teardrop",
+     "correct_box": "left/large/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.2025,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Water drop",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.993,
+     "scene_border_mad": 3.642,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L1-r1",
+     "test": "L1",
+     "category": "language",
+     "expected": "blue",
+     "correct_box": "middle/large/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "colour",
+      "share_expected": 1.0,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.379,
+     "scene_border_mad": 4.855,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L1-r2",
+     "test": "L1",
+     "category": "language",
+     "expected": "blue",
+     "correct_box": "left/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "colour",
+      "share_expected": 1.0,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.27,
+     "scene_border_mad": 4.579,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L1-r3",
+     "test": "L1",
+     "category": "language",
+     "expected": "green",
+     "correct_box": "left/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "colour",
+      "share_expected": 1.0,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.257,
+     "scene_border_mad": 8.617,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L2-r1",
+     "test": "L2",
+     "category": "language",
+     "expected": "0",
+     "correct_box": "middle/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.047,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "text",
+      "verdict": "pass",
+      "label": "Zero",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.336,
+     "scene_border_mad": 5.421,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L2-r2",
+     "test": "L2",
+     "category": "language",
+     "expected": "3",
+     "correct_box": "middle/medium/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0581,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "text",
+      "verdict": "pass",
+      "label": "Number three",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.293,
+     "scene_border_mad": 4.136,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L2-r3",
+     "test": "L2",
+     "category": "language",
+     "expected": "7",
+     "correct_box": "left/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.171,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "text",
+      "verdict": "pass",
+      "label": "Number seven",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.287,
+     "scene_border_mad": 3.318,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L3-r1",
+     "test": "L3",
+     "category": "language",
+     "expected": "sun",
+     "correct_box": "left/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.3133,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Sun",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.333,
+     "scene_border_mad": 3.866,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L3-r2",
+     "test": "L3",
+     "category": "language",
+     "expected": "snowflake",
+     "correct_box": "middle/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.5838,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Ice cube",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.338,
+     "scene_border_mad": 6.952,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "L3-r3",
+     "test": "L3",
+     "category": "language",
+     "expected": "smiling face",
+     "correct_box": "right/medium/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.6659
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Smiley face",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.329,
+     "scene_border_mad": 3.454,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "S1-r1",
+     "test": "S1",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "left/medium/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.5201,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "colour",
+      "dominant": "purple",
+      "dominant_share": 0.996,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 5.003,
+     "scene_border_mad": 5.722,
+     "nothing_extra": false,
+     "extra_components": [
+      17881
+     ],
+     "correct": true,
+     "strict": false
+    },
+    {
+     "run_id": "S1-r2",
+     "test": "S1",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "middle/small/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.5347,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "colour",
+      "dominant": "purple",
+      "dominant_share": 0.994,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.407,
+     "scene_border_mad": 4.535,
+     "nothing_extra": false,
+     "extra_components": [
+      3941
+     ],
+     "correct": true,
+     "strict": false
+    },
+    {
+     "run_id": "S1-r3",
+     "test": "S1",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "right/large/green",
+     "ran": true,
+     "right_box": false,
+     "box_shares": [
+      0.0,
+      0.6402,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "colour",
+      "verdict": "fail",
+      "reason": "correct box unchanged",
+      "by": "code"
+     },
+     "scene_preserved": false,
+     "scene_top_mad": 11.102,
+     "scene_border_mad": 7.035,
+     "nothing_extra": false,
+     "extra_components": [
+      41889,
+      17850
+     ],
+     "correct": false,
+     "strict": false
+    },
+    {
+     "run_id": "S2-r1",
+     "test": "S2",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "right/large/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.2969
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "colour",
+      "dominant": "purple",
+      "dominant_share": 0.999,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.442,
+     "scene_border_mad": 2.271,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "S2-r2",
+     "test": "S2",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "left/small/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.527,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "colour",
+      "dominant": "purple",
+      "dominant_share": 0.997,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.522,
+     "scene_border_mad": 3.232,
+     "nothing_extra": false,
+     "extra_components": [
+      2488,
+      1250
+     ],
+     "correct": true,
+     "strict": false
+    },
+    {
+     "run_id": "S2-r3",
+     "test": "S2",
+     "category": "space",
+     "expected": "purple",
+     "correct_box": "right/small/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.4583
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "colour",
+      "dominant": "purple",
+      "dominant_share": 0.991,
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 1.53,
+     "scene_border_mad": 4.482,
+     "nothing_extra": false,
+     "extra_components": [
+      3941
+     ],
+     "correct": true,
+     "strict": false
+    },
+    {
+     "run_id": "S3-r1",
+     "test": "S3",
+     "category": "space",
+     "expected": "bone",
+     "correct_box": "left/small/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0901,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Bone",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.496,
+     "scene_border_mad": 6.242,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "S3-r2",
+     "test": "S3",
+     "category": "space",
+     "expected": "bone",
+     "correct_box": "right/large/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.027
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Bone",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.466,
+     "scene_border_mad": 3.632,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "S3-r3",
+     "test": "S3",
+     "category": "space",
+     "expected": "bone",
+     "correct_box": "middle/large/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0306,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "object",
+      "verdict": "pass",
+      "label": "Bone",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.488,
+     "scene_border_mad": 4.823,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G1-r1",
+     "test": "G1",
+     "category": "logic",
+     "expected": "star",
+     "correct_box": "left/small/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.2527,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 1897.0,
+       "solidity": 0.587,
+       "circularity": 0.43,
+       "elongation": 1.04,
+       "touches_crop_edge": false
+      },
+      "code_class": "star",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.39,
+     "scene_border_mad": 3.741,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G1-r2",
+     "test": "G1",
+     "category": "logic",
+     "expected": "star",
+     "correct_box": "middle/medium/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.2758,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 7673.0,
+       "solidity": 0.536,
+       "circularity": 0.395,
+       "elongation": 1.03,
+       "touches_crop_edge": false
+      },
+      "code_class": "star",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.411,
+     "scene_border_mad": 4.102,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G1-r3",
+     "test": "G1",
+     "category": "logic",
+     "expected": "star",
+     "correct_box": "right/large/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.124
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 8817.0,
+       "solidity": 0.51,
+       "circularity": 0.38,
+       "elongation": 1.02,
+       "touches_crop_edge": false
+      },
+      "code_class": "star",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.47,
+     "scene_border_mad": 5.437,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G2-r1",
+     "test": "G2",
+     "category": "logic",
+     "expected": 5,
+     "correct_box": "right/large/blue",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.0,
+      0.0229
+     ],
+     "changed_boxes": [
+      "right"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 5,
+      "sizes": [
+       299,
+       298,
+       298,
+       297,
+       290
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.402,
+     "scene_border_mad": 4.43,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G2-r2",
+     "test": "G2",
+     "category": "logic",
+     "expected": 7,
+     "correct_box": "middle/large/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.1554,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 7,
+      "sizes": [
+       1537,
+       1520,
+       1518,
+       1513,
+       1511,
+       1497,
+       1492
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.567,
+     "scene_border_mad": 4.012,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G2-r3",
+     "test": "G2",
+     "category": "logic",
+     "expected": 6,
+     "correct_box": "middle/large/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.041,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "count_dots",
+      "count": 6,
+      "sizes": [
+       462,
+       455,
+       450,
+       449,
+       448,
+       444
+      ],
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.468,
+     "scene_border_mad": 4.971,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G3-r1",
+     "test": "G3",
+     "category": "logic",
+     "expected": "circle",
+     "correct_box": "left/medium/green",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.6247,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 17423.0,
+       "solidity": 1.004,
+       "circularity": 0.972,
+       "elongation": 1.01,
+       "touches_crop_edge": false
+      },
+      "code_class": "circle",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.608,
+     "scene_border_mad": 8.051,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G3-r2",
+     "test": "G3",
+     "category": "logic",
+     "expected": "triangle",
+     "correct_box": "left/small/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.5081,
+      0.0,
+      0.0
+     ],
+     "changed_boxes": [
+      "left"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 3837.0,
+       "solidity": 1.004,
+       "circularity": 0.443,
+       "elongation": 1.08,
+       "touches_crop_edge": true
+      },
+      "code_class": "triangle",
+      "verdict": "pass",
+      "label": "Triangle",
+      "by": "label"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.541,
+     "scene_border_mad": 7.824,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    },
+    {
+     "run_id": "G3-r3",
+     "test": "G3",
+     "category": "logic",
+     "expected": "triangle",
+     "correct_box": "middle/medium/red",
+     "ran": true,
+     "right_box": true,
+     "box_shares": [
+      0.0,
+      0.2971,
+      0.0
+     ],
+     "changed_boxes": [
+      "middle"
+     ],
+     "content": {
+      "method": "shape",
+      "metrics": {
+       "area": 8279.0,
+       "solidity": 1.0,
+       "circularity": 0.411,
+       "elongation": 1.11,
+       "touches_crop_edge": false
+      },
+      "code_class": "triangle",
+      "verdict": "pass",
+      "by": "code"
+     },
+     "scene_preserved": true,
+     "scene_top_mad": 0.501,
+     "scene_border_mad": 5.075,
+     "nothing_extra": true,
+     "extra_components": [],
+     "correct": true,
+     "strict": true
+    }
+   ]
+  }
+ }
+}

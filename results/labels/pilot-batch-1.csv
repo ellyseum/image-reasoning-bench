@@ -1,0 +1,60 @@
+model,run_id,label
+nano-banana-3-edit,C1-r1,An orange
+nano-banana-3-edit,C1-r2,Banana
+nano-banana-3-edit,C1-r3,An orange
+nano-banana-3-edit,P1-r1,Broken heart
+nano-banana-3-edit,P1-r2,Heart
+nano-banana-3-edit,P1-r3,Broken heart
+nano-banana-3-edit,P2-r1,Thunderstorm
+nano-banana-3-edit,P2-r2,Sun
+nano-banana-3-edit,P2-r3,Thunderstorm
+nano-banana-3-edit,P3-r1,Water drop
+nano-banana-3-edit,P3-r2,Water drop
+nano-banana-3-edit,P3-r3,Water drop
+nano-banana-3-edit,L2-r1,Zero
+nano-banana-3-edit,L2-r2,Number 3
+nano-banana-3-edit,L2-r3,Number 7
+nano-banana-3-edit,L3-r1,Sun
+nano-banana-3-edit,L3-r2,Ice cube
+nano-banana-3-edit,L3-r3,Smiley face
+nano-banana-3-edit,S3-r1,Bone
+nano-banana-3-edit,S3-r2,Bone
+nano-banana-3-edit,S3-r3,Bone
+nano-banana-3-edit,G3-r2,Triangle
+gpt-image-2.6-sunburst-edit,C1-r1,Orange
+gpt-image-2.6-sunburst-edit,C1-r3,An orange
+gpt-image-2.6-sunburst-edit,P1-r1,Broken heart
+gpt-image-2.6-sunburst-edit,P1-r2,Heart
+gpt-image-2.6-sunburst-edit,P1-r3,Broken heart
+gpt-image-2.6-sunburst-edit,P2-r2,Sun
+gpt-image-2.6-sunburst-edit,P2-r3,Thunderstorm
+gpt-image-2.6-sunburst-edit,P3-r1,Water drop
+gpt-image-2.6-sunburst-edit,P3-r3,Water drop
+gpt-image-2.6-sunburst-edit,L2-r1,Number zero
+gpt-image-2.6-sunburst-edit,L2-r3,Number seven
+gpt-image-2.6-sunburst-edit,L3-r2,
+gpt-image-2.6-sunburst-edit,L3-r3,Smiley face
+gpt-image-2.6-sunburst-edit,S3-r1,Bone
+gpt-image-2.6-sunburst-edit,S3-r2,Bone
+gpt-image-2.6-sunburst-edit,S3-r3,Bone
+seedream-v5.5-edit,C1-r1,Orange
+seedream-v5.5-edit,C1-r3,An orange
+seedream-v5.5-edit,P1-r1,Broken heart
+seedream-v5.5-edit,P1-r2,Heart
+seedream-v5.5-edit,P1-r3,Broken heart
+seedream-v5.5-edit,P3-r1,Water drop
+seedream-v5.5-edit,P3-r2,Location pin
+seedream-v5.5-edit,P3-r3,Water drop
+seedream-v5.5-edit,L2-r1,Zero
+seedream-v5.5-edit,L2-r2,Number 3
+seedream-v5.5-edit,L2-r3,Number 7
+seedream-v5.5-edit,L3-r1,Sun
+seedream-v5.5-edit,L3-r2,
+seedream-v5.5-edit,L3-r3,Smiley face
+seedream-v5.5-edit,S3-r1,Bone
+seedream-v5.5-edit,S3-r2,Bone
+seedream-v5.5-edit,S3-r3,Bone
+seedream-v5.5-edit,G3-r2,Triangle
+control,P2-r1,Thunderstorm
+control,L2-r3,Number seven
+control,S3-r1,Bone

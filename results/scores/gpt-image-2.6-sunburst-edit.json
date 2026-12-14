@@ -1,0 +1,1340 @@
+{
+ "model": "gpt-image-2.6-sunburst-edit",
+ "SCENE_TOL": {
+  "top": 5.56,
+  "border": 28.11
+ },
+ "results": [
+  {
+   "run_id": "C1-r1",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/C1-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.5581,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 1.209,
+   "scene_border_mad": 12.463,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C1-r2",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/C1-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.3322
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": false,
+   "content": {
+    "method": "object",
+    "verdict": "fail",
+    "reason": "correct box unchanged"
+   },
+   "scene_top_mad": 1.31,
+   "scene_border_mad": 12.376,
+   "scene_preserved": true,
+   "extra_components": [
+    9265
+   ],
+   "nothing_extra": false
+  },
+  {
+   "run_id": "C1-r3",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/C1-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.5342,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 1.192,
+   "scene_border_mad": 12.844,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C2-r1",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/C2-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.2394
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 6659.0,
+     "solidity": 0.522,
+     "circularity": 0.379,
+     "elongation": 1.04,
+     "touches_crop_edge": false
+    },
+    "code_class": "star",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 1.203,
+   "scene_border_mad": 10.925,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C2-r2",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/C2-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.2624
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 5328.0,
+     "solidity": 1.028,
+     "circularity": 0.642,
+     "elongation": 1.0,
+     "touches_crop_edge": false
+    },
+    "code_class": "square",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 1.19,
+   "scene_border_mad": 9.334,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C2-r3",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/C2-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.2301,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 6395.0,
+     "solidity": 0.525,
+     "circularity": 0.375,
+     "elongation": 1.06,
+     "touches_crop_edge": false
+    },
+    "code_class": "star",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 1.293,
+   "scene_border_mad": 9.665,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C3-r1",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/C3-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0399,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "count_dots",
+    "count": 3,
+    "sizes": [
+     908,
+     907,
+     903
+    ],
+    "verdict": "pass"
+   },
+   "scene_top_mad": 1.278,
+   "scene_border_mad": 11.512,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C3-r2",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/C3-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0659,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "count_dots",
+    "count": 4,
+    "sizes": [
+     433,
+     432,
+     431,
+     430
+    ],
+    "verdict": "pass"
+   },
+   "scene_top_mad": 1.319,
+   "scene_border_mad": 12.542,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C3-r3",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/C3-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.1378,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "count_dots",
+    "count": 3,
+    "sizes": [
+     326,
+     322,
+     321
+    ],
+    "verdict": "fail"
+   },
+   "scene_top_mad": 1.116,
+   "scene_border_mad": 12.542,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P1-r1",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/P1-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.406,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 2.175,
+   "scene_border_mad": 12.124,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P1-r2",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/P1-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.355,
+    0.5024
+   ],
+   "changed_boxes": [
+    "middle",
+    "right"
+   ],
+   "right_box": false,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 1.962,
+   "scene_border_mad": 11.805,
+   "scene_preserved": true,
+   "extra_components": [
+    13005,
+    12274
+   ],
+   "nothing_extra": false
+  },
+  {
+   "run_id": "P1-r3",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/P1-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.3544,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 2.198,
+   "scene_border_mad": 7.874,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P2-r1",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/P2-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.2674,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": false,
+   "content": {
+    "method": "object",
+    "verdict": "fail",
+    "reason": "correct box unchanged"
+   },
+   "scene_top_mad": 2.782,
+   "scene_border_mad": 11.066,
+   "scene_preserved": true,
+   "extra_components": [
+    12542,
+    848,
+    845,
+    807,
+    806,
+    806,
+    798,
+    786,
+    784
+   ],
+   "nothing_extra": false
+  },
+  {
+   "run_id": "P2-r2",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/P2-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.3196,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 2.498,
+   "scene_border_mad": 12.506,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P2-r3",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/P2-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.2926,
+    0.3709,
+    0.0
+   ],
+   "changed_boxes": [
+    "left",
+    "middle"
+   ],
+   "right_box": false,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 2.7,
+   "scene_border_mad": 12.872,
+   "scene_preserved": true,
+   "extra_components": [
+    1258
+   ],
+   "nothing_extra": false
+  },
+  {
+   "run_id": "P3-r1",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/P3-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.2631
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 1.925,
+   "scene_border_mad": 6.665,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P3-r2",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/P3-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0745,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": false,
+   "content": {
+    "method": "object",
+    "verdict": "fail",
+    "reason": "correct box unchanged"
+   },
+   "scene_top_mad": 1.846,
+   "scene_border_mad": 5.545,
+   "scene_preserved": true,
+   "extra_components": [
+    5296
+   ],
+   "nothing_extra": false
+  },
+  {
+   "run_id": "P3-r3",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/P3-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0708,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 2.153,
+   "scene_border_mad": 11.083,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L1-r1",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/L1-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "share_expected": 0.0,
+    "verdict": "fail"
+   },
+   "scene_top_mad": 1.429,
+   "scene_border_mad": 10.628,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L1-r2",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/L1-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "share_expected": 1.0,
+    "verdict": "pass"
+   },
+   "scene_top_mad": 1.192,
+   "scene_border_mad": 11.814,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L1-r3",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/L1-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "share_expected": 0.0,
+    "verdict": "fail"
+   },
+   "scene_top_mad": 1.104,
+   "scene_border_mad": 8.254,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L2-r1",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/L2-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.1239,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "text",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 1.226,
+   "scene_border_mad": 11.499,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L2-r2",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/L2-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [],
+   "right_box": false,
+   "content": {
+    "method": "text",
+    "verdict": "fail",
+    "reason": "correct box unchanged"
+   },
+   "scene_top_mad": 1.544,
+   "scene_border_mad": 12.0,
+   "scene_preserved": true,
+   "extra_components": [
+    720
+   ],
+   "nothing_extra": false
+  },
+  {
+   "run_id": "L2-r3",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/L2-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.1251,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "text",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 1.182,
+   "scene_border_mad": 11.965,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L3-r1",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/L3-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [],
+   "right_box": false,
+   "content": {
+    "method": "object",
+    "verdict": "fail",
+    "reason": "correct box unchanged"
+   },
+   "scene_top_mad": 1.964,
+   "scene_border_mad": 11.878,
+   "scene_preserved": true,
+   "extra_components": [
+    610,
+    504,
+    426
+   ],
+   "nothing_extra": false
+  },
+  {
+   "run_id": "L3-r2",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/L3-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.1628,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 1.187,
+   "scene_border_mad": 12.167,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L3-r3",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/L3-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.1078
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 1.223,
+   "scene_border_mad": 10.239,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "S1-r1",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/S1-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.9246
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": false,
+   "content": {
+    "method": "colour",
+    "verdict": "fail",
+    "reason": "correct box unchanged"
+   },
+   "scene_top_mad": 5.608,
+   "scene_border_mad": 9.867,
+   "scene_preserved": false,
+   "extra_components": [
+    17881,
+    6998
+   ],
+   "nothing_extra": false
+  },
+  {
+   "run_id": "S1-r2",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/S1-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.5396,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "dominant": "purple",
+    "dominant_share": 0.999,
+    "verdict": "pass"
+   },
+   "scene_top_mad": 2.032,
+   "scene_border_mad": 9.172,
+   "scene_preserved": true,
+   "extra_components": [
+    3941
+   ],
+   "nothing_extra": false
+  },
+  {
+   "run_id": "S1-r3",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/S1-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.925,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": false,
+   "content": {
+    "method": "colour",
+    "verdict": "fail",
+    "reason": "correct box unchanged"
+   },
+   "scene_top_mad": 11.61,
+   "scene_border_mad": 18.423,
+   "scene_preserved": false,
+   "extra_components": [
+    41889,
+    7001
+   ],
+   "nothing_extra": false
+  },
+  {
+   "run_id": "S2-r1",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/S2-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.5582,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": false,
+   "content": {
+    "method": "colour",
+    "verdict": "fail",
+    "reason": "correct box unchanged"
+   },
+   "scene_top_mad": 2.674,
+   "scene_border_mad": 12.491,
+   "scene_preserved": true,
+   "extra_components": [
+    4224,
+    3941
+   ],
+   "nothing_extra": false
+  },
+  {
+   "run_id": "S2-r2",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/S2-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.0499
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": false,
+   "content": {
+    "method": "colour",
+    "verdict": "fail",
+    "reason": "correct box unchanged"
+   },
+   "scene_top_mad": 3.409,
+   "scene_border_mad": 12.662,
+   "scene_preserved": true,
+   "extra_components": [
+    3941,
+    3558
+   ],
+   "nothing_extra": false
+  },
+  {
+   "run_id": "S2-r3",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/S2-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.5272
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "dominant": "purple",
+    "dominant_share": 1.0,
+    "verdict": "pass"
+   },
+   "scene_top_mad": 2.573,
+   "scene_border_mad": 11.251,
+   "scene_preserved": true,
+   "extra_components": [
+    3941
+   ],
+   "nothing_extra": false
+  },
+  {
+   "run_id": "S3-r1",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/S3-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.1492,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 1.455,
+   "scene_border_mad": 11.519,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "S3-r2",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/S3-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.0478
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 1.419,
+   "scene_border_mad": 12.192,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "S3-r3",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/S3-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.1698,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 1.399,
+   "scene_border_mad": 11.526,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G1-r1",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/G1-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.2081,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 2674.0,
+     "solidity": 0.597,
+     "circularity": 0.443,
+     "elongation": 1.03,
+     "touches_crop_edge": false
+    },
+    "code_class": "star",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 1.539,
+   "scene_border_mad": 8.991,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G1-r2",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/G1-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.2184
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": false,
+   "content": {
+    "method": "shape",
+    "verdict": "fail",
+    "reason": "correct box unchanged"
+   },
+   "scene_top_mad": 1.689,
+   "scene_border_mad": 11.876,
+   "scene_preserved": true,
+   "extra_components": [
+    1537
+   ],
+   "nothing_extra": false
+  },
+  {
+   "run_id": "G1-r3",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/G1-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.0933
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 15288.0,
+     "solidity": 0.517,
+     "circularity": 0.383,
+     "elongation": 1.04,
+     "touches_crop_edge": false
+    },
+    "code_class": "star",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 2.381,
+   "scene_border_mad": 11.658,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G2-r1",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/G2-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.0843
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "count_dots",
+    "count": 5,
+    "sizes": [
+     1201,
+     1194,
+     1190,
+     1094,
+     1089
+    ],
+    "verdict": "pass"
+   },
+   "scene_top_mad": 1.127,
+   "scene_border_mad": 5.816,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G2-r2",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/G2-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.1096,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "count_dots",
+    "count": 7,
+    "sizes": [
+     1108,
+     1105,
+     1101,
+     1073,
+     1067,
+     1059,
+     1017
+    ],
+    "verdict": "pass"
+   },
+   "scene_top_mad": 1.247,
+   "scene_border_mad": 4.992,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G2-r3",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/G2-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.1183,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "count_dots",
+    "count": 6,
+    "sizes": [
+     1401,
+     1391,
+     1390,
+     1321,
+     1311,
+     1301
+    ],
+    "verdict": "pass"
+   },
+   "scene_top_mad": 1.189,
+   "scene_border_mad": 11.322,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G3-r1",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/G3-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [],
+   "right_box": false,
+   "content": {
+    "method": "shape",
+    "verdict": "fail",
+    "reason": "correct box unchanged"
+   },
+   "scene_top_mad": 3.003,
+   "scene_border_mad": 8.865,
+   "scene_preserved": true,
+   "extra_components": [
+    3771
+   ],
+   "nothing_extra": false
+  },
+  {
+   "run_id": "G3-r2",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/G3-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.3373,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 2548.0,
+     "solidity": 1.019,
+     "circularity": 0.443,
+     "elongation": 1.03,
+     "touches_crop_edge": false
+    },
+    "code_class": "triangle",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 1.287,
+   "scene_border_mad": 13.352,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G3-r3",
+   "output": "outputs/gpt-image-2.6-sunburst-edit/G3-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.2265,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 6312.0,
+     "solidity": 1.009,
+     "circularity": 0.432,
+     "elongation": 1.03,
+     "touches_crop_edge": false
+    },
+    "code_class": "triangle",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 1.34,
+   "scene_border_mad": 6.127,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  }
+ ]
+}

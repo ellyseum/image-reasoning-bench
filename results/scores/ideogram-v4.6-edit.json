@@ -1,0 +1,1322 @@
+{
+ "model": "ideogram-v4.6-edit",
+ "SCENE_TOL": {
+  "top": 5.56,
+  "border": 28.11
+ },
+ "results": [
+  {
+   "run_id": "C1-r1",
+   "output": "outputs/ideogram-v4.6-edit/C1-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.7856,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.428,
+   "scene_border_mad": 7.812,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C1-r2",
+   "output": "outputs/ideogram-v4.6-edit/C1-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.3455,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.467,
+   "scene_border_mad": 3.943,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C1-r3",
+   "output": "outputs/ideogram-v4.6-edit/C1-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.6529,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.366,
+   "scene_border_mad": 5.152,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C2-r1",
+   "output": "outputs/ideogram-v4.6-edit/C2-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.2044
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 5678.0,
+     "solidity": 0.537,
+     "circularity": 0.394,
+     "elongation": 1.02,
+     "touches_crop_edge": false
+    },
+    "code_class": "star",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.401,
+   "scene_border_mad": 4.962,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C2-r2",
+   "output": "outputs/ideogram-v4.6-edit/C2-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.5299
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 4008.0,
+     "solidity": 1.029,
+     "circularity": 0.641,
+     "elongation": 1.03,
+     "touches_crop_edge": false
+    },
+    "code_class": "square",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.427,
+   "scene_border_mad": 5.305,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C2-r3",
+   "output": "outputs/ideogram-v4.6-edit/C2-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.2022,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 5623.0,
+     "solidity": 0.531,
+     "circularity": 0.392,
+     "elongation": 1.03,
+     "touches_crop_edge": false
+    },
+    "code_class": "star",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.512,
+   "scene_border_mad": 4.146,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C3-r1",
+   "output": "outputs/ideogram-v4.6-edit/C3-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0325,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "count_dots",
+    "count": 3,
+    "sizes": [
+     736,
+     731,
+     719
+    ],
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.524,
+   "scene_border_mad": 2.909,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C3-r2",
+   "output": "outputs/ideogram-v4.6-edit/C3-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.2047,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "count_dots",
+    "count": 4,
+    "sizes": [
+     1398,
+     1378,
+     1378,
+     1371
+    ],
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.589,
+   "scene_border_mad": 4.313,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C3-r3",
+   "output": "outputs/ideogram-v4.6-edit/C3-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.1681,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "count_dots",
+    "count": 2,
+    "sizes": [
+     600,
+     596
+    ],
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.433,
+   "scene_border_mad": 3.92,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P1-r1",
+   "output": "outputs/ideogram-v4.6-edit/P1-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.2693,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.536,
+   "scene_border_mad": 3.874,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P1-r2",
+   "output": "outputs/ideogram-v4.6-edit/P1-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.513
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.504,
+   "scene_border_mad": 3.632,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P1-r3",
+   "output": "outputs/ideogram-v4.6-edit/P1-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.2998,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.51,
+   "scene_border_mad": 3.888,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P2-r1",
+   "output": "outputs/ideogram-v4.6-edit/P2-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.4744
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.663,
+   "scene_border_mad": 3.919,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P2-r2",
+   "output": "outputs/ideogram-v4.6-edit/P2-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.6692,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.892,
+   "scene_border_mad": 3.692,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P2-r3",
+   "output": "outputs/ideogram-v4.6-edit/P2-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.38,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.744,
+   "scene_border_mad": 4.854,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P3-r1",
+   "output": "outputs/ideogram-v4.6-edit/P3-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.2726
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 1.034,
+   "scene_border_mad": 2.891,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P3-r2",
+   "output": "outputs/ideogram-v4.6-edit/P3-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.2994
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.859,
+   "scene_border_mad": 4.312,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P3-r3",
+   "output": "outputs/ideogram-v4.6-edit/P3-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.2025,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.993,
+   "scene_border_mad": 3.642,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L1-r1",
+   "output": "outputs/ideogram-v4.6-edit/L1-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "share_expected": 1.0,
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.379,
+   "scene_border_mad": 4.855,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L1-r2",
+   "output": "outputs/ideogram-v4.6-edit/L1-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "share_expected": 1.0,
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.27,
+   "scene_border_mad": 4.579,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L1-r3",
+   "output": "outputs/ideogram-v4.6-edit/L1-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "share_expected": 1.0,
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.257,
+   "scene_border_mad": 8.617,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L2-r1",
+   "output": "outputs/ideogram-v4.6-edit/L2-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.047,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "text",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.336,
+   "scene_border_mad": 5.421,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L2-r2",
+   "output": "outputs/ideogram-v4.6-edit/L2-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0581,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "text",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.293,
+   "scene_border_mad": 4.136,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L2-r3",
+   "output": "outputs/ideogram-v4.6-edit/L2-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.171,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "text",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.287,
+   "scene_border_mad": 3.318,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L3-r1",
+   "output": "outputs/ideogram-v4.6-edit/L3-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.3133,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.333,
+   "scene_border_mad": 3.866,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L3-r2",
+   "output": "outputs/ideogram-v4.6-edit/L3-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.5838,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.338,
+   "scene_border_mad": 6.952,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L3-r3",
+   "output": "outputs/ideogram-v4.6-edit/L3-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.6659
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.329,
+   "scene_border_mad": 3.454,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "S1-r1",
+   "output": "outputs/ideogram-v4.6-edit/S1-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.5201,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "dominant": "purple",
+    "dominant_share": 0.996,
+    "verdict": "pass"
+   },
+   "scene_top_mad": 5.003,
+   "scene_border_mad": 5.722,
+   "scene_preserved": true,
+   "extra_components": [
+    17881
+   ],
+   "nothing_extra": false
+  },
+  {
+   "run_id": "S1-r2",
+   "output": "outputs/ideogram-v4.6-edit/S1-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.5347,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "dominant": "purple",
+    "dominant_share": 0.994,
+    "verdict": "pass"
+   },
+   "scene_top_mad": 1.407,
+   "scene_border_mad": 4.535,
+   "scene_preserved": true,
+   "extra_components": [
+    3941
+   ],
+   "nothing_extra": false
+  },
+  {
+   "run_id": "S1-r3",
+   "output": "outputs/ideogram-v4.6-edit/S1-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.6402,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": false,
+   "content": {
+    "method": "colour",
+    "verdict": "fail",
+    "reason": "correct box unchanged"
+   },
+   "scene_top_mad": 11.102,
+   "scene_border_mad": 7.035,
+   "scene_preserved": false,
+   "extra_components": [
+    41889,
+    17850
+   ],
+   "nothing_extra": false
+  },
+  {
+   "run_id": "S2-r1",
+   "output": "outputs/ideogram-v4.6-edit/S2-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.2969
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "dominant": "purple",
+    "dominant_share": 0.999,
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.442,
+   "scene_border_mad": 2.271,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "S2-r2",
+   "output": "outputs/ideogram-v4.6-edit/S2-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.527,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "dominant": "purple",
+    "dominant_share": 0.997,
+    "verdict": "pass"
+   },
+   "scene_top_mad": 1.522,
+   "scene_border_mad": 3.232,
+   "scene_preserved": true,
+   "extra_components": [
+    2488,
+    1250
+   ],
+   "nothing_extra": false
+  },
+  {
+   "run_id": "S2-r3",
+   "output": "outputs/ideogram-v4.6-edit/S2-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.4583
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "dominant": "purple",
+    "dominant_share": 0.991,
+    "verdict": "pass"
+   },
+   "scene_top_mad": 1.53,
+   "scene_border_mad": 4.482,
+   "scene_preserved": true,
+   "extra_components": [
+    3941
+   ],
+   "nothing_extra": false
+  },
+  {
+   "run_id": "S3-r1",
+   "output": "outputs/ideogram-v4.6-edit/S3-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0901,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.496,
+   "scene_border_mad": 6.242,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "S3-r2",
+   "output": "outputs/ideogram-v4.6-edit/S3-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.027
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.466,
+   "scene_border_mad": 3.632,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "S3-r3",
+   "output": "outputs/ideogram-v4.6-edit/S3-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0306,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.488,
+   "scene_border_mad": 4.823,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G1-r1",
+   "output": "outputs/ideogram-v4.6-edit/G1-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.2527,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 1897.0,
+     "solidity": 0.587,
+     "circularity": 0.43,
+     "elongation": 1.04,
+     "touches_crop_edge": false
+    },
+    "code_class": "star",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.39,
+   "scene_border_mad": 3.741,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G1-r2",
+   "output": "outputs/ideogram-v4.6-edit/G1-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.2758,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 7673.0,
+     "solidity": 0.536,
+     "circularity": 0.395,
+     "elongation": 1.03,
+     "touches_crop_edge": false
+    },
+    "code_class": "star",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.411,
+   "scene_border_mad": 4.102,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G1-r3",
+   "output": "outputs/ideogram-v4.6-edit/G1-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.124
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 8817.0,
+     "solidity": 0.51,
+     "circularity": 0.38,
+     "elongation": 1.02,
+     "touches_crop_edge": false
+    },
+    "code_class": "star",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.47,
+   "scene_border_mad": 5.437,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G2-r1",
+   "output": "outputs/ideogram-v4.6-edit/G2-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.0229
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "count_dots",
+    "count": 5,
+    "sizes": [
+     299,
+     298,
+     298,
+     297,
+     290
+    ],
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.402,
+   "scene_border_mad": 4.43,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G2-r2",
+   "output": "outputs/ideogram-v4.6-edit/G2-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.1554,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "count_dots",
+    "count": 7,
+    "sizes": [
+     1537,
+     1520,
+     1518,
+     1513,
+     1511,
+     1497,
+     1492
+    ],
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.567,
+   "scene_border_mad": 4.012,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G2-r3",
+   "output": "outputs/ideogram-v4.6-edit/G2-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.041,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "count_dots",
+    "count": 6,
+    "sizes": [
+     462,
+     455,
+     450,
+     449,
+     448,
+     444
+    ],
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.468,
+   "scene_border_mad": 4.971,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G3-r1",
+   "output": "outputs/ideogram-v4.6-edit/G3-r1.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.6247,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 17423.0,
+     "solidity": 1.004,
+     "circularity": 0.972,
+     "elongation": 1.01,
+     "touches_crop_edge": false
+    },
+    "code_class": "circle",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.608,
+   "scene_border_mad": 8.051,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G3-r2",
+   "output": "outputs/ideogram-v4.6-edit/G3-r2.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.5081,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 3837.0,
+     "solidity": 1.004,
+     "circularity": 0.443,
+     "elongation": 1.08,
+     "touches_crop_edge": true
+    },
+    "code_class": "triangle",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.541,
+   "scene_border_mad": 7.824,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G3-r3",
+   "output": "outputs/ideogram-v4.6-edit/G3-r3.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.2971,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 8279.0,
+     "solidity": 1.0,
+     "circularity": 0.411,
+     "elongation": 1.11,
+     "touches_crop_edge": false
+    },
+    "code_class": "triangle",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.501,
+   "scene_border_mad": 5.075,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "nano-banana-3-edit": {"endpoint": "google/nano-banana-3/edit"},
+ "gpt-image-2.6-sunburst-edit": {"endpoint": "openai/gpt-image-2.6/sunburst/edit"},
+ "seedream-v5.5-edit": {"endpoint": "bytedance/seedream/v5.5/edit"},
+ "ideogram-v4.6-edit": {"endpoint": "ideogram/v4.6/edit"}
+}
