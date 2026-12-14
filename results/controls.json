@@ -1,0 +1,1350 @@
+{
+ "PIX_T": 40,
+ "MARGIN": 3,
+ "BOX_SHARE": 0.015,
+ "EXTRA_AREA": 200,
+ "OPEN_R": 2,
+ "noise_control": {
+  "what": "code-drawn answer, JPEG q75, resized 1024->960->1024",
+  "top_mad_max": 1.852,
+  "top_mad_mean": 0.688,
+  "border_mad_max": 9.369,
+  "border_mad_mean": 9.037
+ },
+ "SCENE_TOL": {
+  "top": 5.56,
+  "border": 28.11
+ },
+ "SCENE_TOL_rule": "per region (scene rows 0..505, border pixels): max(2.0, 3 x the largest noise-control MAD of that region)",
+ "untouched_input": {
+  "right_box_failed": 45,
+  "of": 45,
+  "verdict": "PASS (all fail right_box)"
+ },
+ "drawn_answer": {
+  "all_checks_pass": 45,
+  "of": 45,
+  "content_by_code_pass": 24,
+  "content_needs_label": 21,
+  "failures": [],
+  "verdict": "PASS"
+ },
+ "noisy_answer": {
+  "all_checks_pass": 45,
+  "of": 45,
+  "failures": []
+ },
+ "negative_controls": {
+  "wrong_content_failed": 18,
+  "wrong_content_of": 18,
+  "wrong_box_failed": 45,
+  "wrong_box_of": 45,
+  "stray_mark_failed": 45,
+  "stray_mark_of": 45,
+  "not_failed": []
+ },
+ "drawn_answer_details": [
+  {
+   "run_id": "C1-r1",
+   "output": "outputs/_controls/C1-r1-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.4674,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C1-r2",
+   "output": "outputs/_controls/C1-r2-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.1268,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.255,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C1-r3",
+   "output": "outputs/_controls/C1-r3-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.4674,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C2-r1",
+   "output": "outputs/_controls/C2-r1-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.1659
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 4607.0,
+     "solidity": 0.573,
+     "circularity": 0.418,
+     "elongation": 1.01,
+     "touches_crop_edge": false
+    },
+    "code_class": "star",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C2-r2",
+   "output": "outputs/_controls/C2-r2-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.4444
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 3364.0,
+     "solidity": 1.035,
+     "circularity": 0.643,
+     "elongation": 1.0,
+     "touches_crop_edge": false
+    },
+    "code_class": "square",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C2-r3",
+   "output": "outputs/_controls/C2-r3-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.1659,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 4607.0,
+     "solidity": 0.573,
+     "circularity": 0.418,
+     "elongation": 1.01,
+     "touches_crop_edge": false
+    },
+    "code_class": "star",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C3-r1",
+   "output": "outputs/_controls/C3-r1-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0553,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "count_dots",
+    "count": 3,
+    "sizes": [
+     1313,
+     1313,
+     1313
+    ],
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C3-r2",
+   "output": "outputs/_controls/C3-r2-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0752,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "count_dots",
+    "count": 4,
+    "sizes": [
+     524,
+     524,
+     524,
+     524
+    ],
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "C3-r3",
+   "output": "outputs/_controls/C3-r3-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0428,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "count_dots",
+    "count": 2,
+    "sizes": [
+     162,
+     162
+    ],
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P1-r1",
+   "output": "outputs/_controls/P1-r1-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.3319,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P1-r2",
+   "output": "outputs/_controls/P1-r2-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.3685
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P1-r3",
+   "output": "outputs/_controls/P1-r3-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.3319,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P2-r1",
+   "output": "outputs/_controls/P2-r1-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.222
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P2-r2",
+   "output": "outputs/_controls/P2-r2-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.1792,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P2-r3",
+   "output": "outputs/_controls/P2-r3-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.2033,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P3-r1",
+   "output": "outputs/_controls/P3-r1-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.1638
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P3-r2",
+   "output": "outputs/_controls/P3-r2-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.1678
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "P3-r3",
+   "output": "outputs/_controls/P3-r3-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.1638,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L1-r1",
+   "output": "outputs/_controls/L1-r1-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "share_expected": 1.0,
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L1-r2",
+   "output": "outputs/_controls/L1-r2-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "share_expected": 1.0,
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L1-r3",
+   "output": "outputs/_controls/L1-r3-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "share_expected": 1.0,
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L2-r1",
+   "output": "outputs/_controls/L2-r1-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0909,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "text",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L2-r2",
+   "output": "outputs/_controls/L2-r2-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0778,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "text",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L2-r3",
+   "output": "outputs/_controls/L2-r3-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.063,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "text",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L3-r1",
+   "output": "outputs/_controls/L3-r1-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.1615,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L3-r2",
+   "output": "outputs/_controls/L3-r2-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0852,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "L3-r3",
+   "output": "outputs/_controls/L3-r3-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.4184
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "S1-r1",
+   "output": "outputs/_controls/S1-r1-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.4184,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "dominant": "purple",
+    "dominant_share": 1.0,
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "S1-r2",
+   "output": "outputs/_controls/S1-r2-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.4508,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "dominant": "purple",
+    "dominant_share": 1.0,
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "S1-r3",
+   "output": "outputs/_controls/S1-r3-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.406
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "dominant": "purple",
+    "dominant_share": 1.0,
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "S2-r1",
+   "output": "outputs/_controls/S2-r1-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.406
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "dominant": "purple",
+    "dominant_share": 1.0,
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "S2-r2",
+   "output": "outputs/_controls/S2-r2-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.4508,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "dominant": "purple",
+    "dominant_share": 1.0,
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "S2-r3",
+   "output": "outputs/_controls/S2-r3-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.4508
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "colour",
+    "dominant": "purple",
+    "dominant_share": 1.0,
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "S3-r1",
+   "output": "outputs/_controls/S3-r1-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.1585,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "S3-r2",
+   "output": "outputs/_controls/S3-r2-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.1374
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "S3-r3",
+   "output": "outputs/_controls/S3-r3-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.1374,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "object",
+    "verdict": "needs_label"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G1-r1",
+   "output": "outputs/_controls/G1-r1-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.1743,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 1301.0,
+     "solidity": 0.606,
+     "circularity": 0.422,
+     "elongation": 1.07,
+     "touches_crop_edge": false
+    },
+    "code_class": "star",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G1-r2",
+   "output": "outputs/_controls/G1-r2-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.1659,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 4607.0,
+     "solidity": 0.573,
+     "circularity": 0.418,
+     "elongation": 1.01,
+     "touches_crop_edge": false
+    },
+    "code_class": "star",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G1-r3",
+   "output": "outputs/_controls/G1-r3-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.1607
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 11439.0,
+     "solidity": 0.55,
+     "circularity": 0.412,
+     "elongation": 1.01,
+     "touches_crop_edge": false
+    },
+    "code_class": "star",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G2-r1",
+   "output": "outputs/_controls/G2-r1-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0,
+    0.0506
+   ],
+   "changed_boxes": [
+    "right"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "count_dots",
+    "count": 5,
+    "sizes": [
+     722,
+     722,
+     722,
+     722,
+     722
+    ],
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G2-r2",
+   "output": "outputs/_controls/G2-r2-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0683,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "count_dots",
+    "count": 7,
+    "sizes": [
+     696,
+     696,
+     696,
+     696,
+     696,
+     696,
+     696
+    ],
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G2-r3",
+   "output": "outputs/_controls/G2-r3-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.0608,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "count_dots",
+    "count": 6,
+    "sizes": [
+     722,
+     722,
+     722,
+     722,
+     722,
+     722
+    ],
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G3-r1",
+   "output": "outputs/_controls/G3-r1-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.4184,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 11668.0,
+     "solidity": 1.007,
+     "circularity": 0.983,
+     "elongation": 1.0,
+     "touches_crop_edge": false
+    },
+    "code_class": "circle",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G3-r2",
+   "output": "outputs/_controls/G3-r2-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.2611,
+    0.0,
+    0.0
+   ],
+   "changed_boxes": [
+    "left"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 1973.0,
+     "solidity": 1.021,
+     "circularity": 0.431,
+     "elongation": 1.07,
+     "touches_crop_edge": false
+    },
+    "code_class": "triangle",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  },
+  {
+   "run_id": "G3-r3",
+   "output": "outputs/_controls/G3-r3-answer.png",
+   "output_size": [
+    1024,
+    1024
+   ],
+   "box_shares": [
+    0.0,
+    0.2426,
+    0.0
+   ],
+   "changed_boxes": [
+    "middle"
+   ],
+   "right_box": true,
+   "content": {
+    "method": "shape",
+    "metrics": {
+     "area": 6762.0,
+     "solidity": 1.011,
+     "circularity": 0.413,
+     "elongation": 1.08,
+     "touches_crop_edge": false
+    },
+    "code_class": "triangle",
+    "verdict": "pass"
+   },
+   "scene_top_mad": 0.0,
+   "scene_border_mad": 0.0,
+   "scene_preserved": true,
+   "extra_components": [],
+   "nothing_extra": true
+  }
+ ]
+}
