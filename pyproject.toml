@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "image-reasoning-bench"
-version = "0.0.0"
+version = "0.1.0"
 description = "Can an image-editing model reason? 45 drawn inputs, a run list and an offline scorer."
 readme = "README.md"
 license = "MIT"
